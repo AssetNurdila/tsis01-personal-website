@@ -1,7 +1,7 @@
 # TSIS #01 — Vibe-Coded Personal Website
 ## Task 4. Vibe-Coded Implementation
 
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **AI tool:** Claude Code (desktop app, Code tab), model **Claude Opus 5.5** (`claude-opus-5-5`)
 **Date of first generation:** 28.11.2026
 
@@ -69,7 +69,7 @@ Two defects were found when it was tested in the browser (DEF-01, DEF-02 in T6).
 
 ## 3. Repository
 
-- **Hosting:** GitHub, private repository until submission: `https://github.com/[username]/[repo]` *(fill in)*
+- **Hosting:** GitHub, private repository until submission: `https://github.com/AssetNurdila/[repo]` *(fill in)*
 - **Required files:** `README.md` (overview, commands, deployment), `AGENTS.md` (scope, commands, conventions, acceptance criteria), `LICENSES.md`
 - **Commit style:** Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`). One logical change per commit.
 

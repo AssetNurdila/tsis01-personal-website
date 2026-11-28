@@ -2,7 +2,7 @@
 ## Task 2. Content, Privacy and Ethical Review
 
 **Course:** Software Engineering
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **Version:** 1.0
 **Date:** [dd.mm.2026]
 **Related requirements:** FR-09, NFR-04, NFR-05, RSK-01, RSK-03, RSK-06, EX-05

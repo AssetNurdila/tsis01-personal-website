@@ -6,14 +6,14 @@
 window.I18N = window.I18N || {};
 window.I18N.en = {
   meta: {
-    home:       { title: '[Your Name] — Student at KBTU', description: 'Personal website of [Your Name], a [Major] student at Kazakh-British Technical University.' },
-    education:  { title: 'Education — [Your Name]', description: 'Education of [Your Name]: KBTU and previous high school.' },
-    subjects:   { title: 'Subjects & Portfolio — [Your Name]', description: 'Completed university subjects and what I learned in them.' },
-    activities: { title: 'Activities — [Your Name]', description: 'Hobbies, achievements and extracurricular activities of [Your Name].' },
-    projects:   { title: 'Projects — [Your Name]', description: 'Projects and evidence of skills by [Your Name].' },
-    plans:      { title: 'Future Plans — [Your Name]', description: 'Study and career plans of [Your Name].' },
-    contact:    { title: 'Contact & Privacy — [Your Name]', description: 'How to contact [Your Name] and the privacy statement of this website.' },
-    notFound:   { title: 'Page not found — [Your Name]', description: 'The page you are looking for does not exist.' }
+    home:       { title: 'Asset Nurdilla — Information Systems student at KBTU', description: 'Personal website of Asset Nurdilla, a third-year Information Systems student at Kazakh-British Technical University.' },
+    education:  { title: 'Education — Asset Nurdilla', description: 'Education of Asset Nurdilla: KBTU and previous high school.' },
+    subjects:   { title: 'Subjects & Portfolio — Asset Nurdilla', description: 'University subjects studied by Asset Nurdilla and what they cover.' },
+    activities: { title: 'Activities — Asset Nurdilla', description: 'Hobbies, achievements and extracurricular activities of Asset Nurdilla.' },
+    projects:   { title: 'Projects — Asset Nurdilla', description: 'Projects and evidence of skills by Asset Nurdilla.' },
+    plans:      { title: 'Future Plans — Asset Nurdilla', description: 'Study and career plans of Asset Nurdilla.' },
+    contact:    { title: 'Contact & Privacy — Asset Nurdilla', description: 'How to contact Asset Nurdilla and the privacy statement of this website.' },
+    notFound:   { title: 'Page not found — Asset Nurdilla', description: 'The page you are looking for does not exist.' }
   },
 
   ui: {
@@ -38,19 +38,19 @@ window.I18N.en = {
   },
 
   profile: {
-    name: '[Your Name]',
-    role: '[Major] student at KBTU',
-    avatarAlt: 'Illustrated avatar of [Your Name]'
+    name: 'Asset Nurdilla',
+    role: 'Information Systems student at KBTU',
+    avatarAlt: 'Illustrated avatar of Asset Nurdilla'
   },
 
   home: {
     eyebrow: 'Hello, I am',
-    intro: '[Write 2–4 sentences about yourself: what you study at KBTU, what you enjoy building or learning, and what you are looking for, for example an internship.]',
+    intro: 'I am a third-year Information Systems student at Kazakh-British Technical University in Almaty. I have built several websites for restaurants and a Russian-language project with an AI chatbot built into it. I am currently looking for an internship or a job.',
     ctaProjects: 'See my projects',
     ctaContact: 'Contact me',
     exploreTitle: 'Explore',
     cardEducation: 'KBTU, my major and my school.',
-    cardSubjects: 'Courses I have completed.',
+    cardSubjects: 'Courses I have studied.',
     cardActivities: 'Hobbies, achievements and clubs.',
     cardProjects: 'Things I have built.',
     cardPlans: 'Where I am heading next.',
@@ -63,13 +63,13 @@ window.I18N.en = {
     lead: 'My path from school to university.',
     items: [
       {
-        period: '[20XX] – present',
+        period: '2024 – 2028 (expected)',
         title: 'Kazakh-British Technical University (KBTU)',
         place: 'Almaty, Kazakhstan',
-        text: '[School / Faculty] · [Major] · [N]-year student.'
+        text: 'Information Systems · 3rd-year student.'
       },
       {
-        period: '[20XX] – [20XX]',
+        period: '[20XX] – 2024',
         title: '[Name of your previous high school]',
         place: '[City]',
         text: '[One sentence about your school, for example its profile: physics and mathematics.]'
@@ -80,12 +80,11 @@ window.I18N.en = {
   subjects: {
     eyebrow: 'Subjects & Portfolio',
     title: 'What I have studied',
-    lead: 'A selection of university courses and what I learned in each of them.',
+    lead: 'A selection of university courses and what they cover.',
     items: [
       { tag: 'Current semester', title: 'Software Engineering', text: 'Requirements, design and UML, testing, Agile planning and AI-assisted development. This website is the course project.' },
-      { tag: '[Semester]', title: '[Subject name]', text: '[1–2 sentences: what you learned or built in this course.]' },
-      { tag: '[Semester]', title: '[Subject name]', text: '[1–2 sentences: what you learned or built in this course.]' },
-      { tag: '[Semester]', title: '[Subject name]', text: '[1–2 sentences: what you learned or built in this course.]' }
+      { tag: 'Completed course', title: 'Algorithms', text: 'Design and analysis of algorithms: sorting, searching, recursion, graph algorithms and time complexity.' },
+      { tag: 'Completed course', title: 'Databases', text: 'Relational database design, SQL queries, normalization and working with a database management system.' }
     ]
   },
 
@@ -98,8 +97,7 @@ window.I18N.en = {
         id: 'hobbies',
         title: 'Hobbies',
         items: [
-          { title: '[Hobby]', year: '', text: '[One sentence about it.]' },
-          { title: '[Hobby]', year: '', text: '[One sentence about it.]' }
+          { title: 'Volleyball', year: '', text: 'I play volleyball in my free time.' }
         ]
       },
       {
@@ -134,9 +132,16 @@ window.I18N.en = {
         linkLabel: 'Source code'
       },
       {
-        title: '[Project name]',
-        text: '[2–3 sentences: the problem, what you built and your role.]',
-        tech: ['[Technology]', '[Technology]'],
+        title: 'Russian-language project with an AI chatbot',
+        text: 'A project for the Russian language with an AI chatbot integrated inside it.',
+        tech: ['AI chatbot integration'],
+        link: '',
+        linkLabel: 'Open project'
+      },
+      {
+        title: 'Websites for restaurants',
+        text: 'Several websites built for restaurants.',
+        tech: ['Web development'],
         link: '',
         linkLabel: 'Open project'
       }
@@ -148,9 +153,8 @@ window.I18N.en = {
     title: 'Where I am heading',
     lead: 'My goals for the next few years.',
     items: [
-      { tag: 'Study', title: '[Short-term study goal]', text: '[For example: improve in a specific area, finish a course or certificate.]' },
-      { tag: 'Career', title: '[Career goal]', text: '[For example: the kind of internship or role you are looking for.]' },
-      { tag: 'Personal', title: '[Personal goal]', text: '[Optional: a language, skill or habit you want to develop.]' }
+      { tag: 'Study', title: 'Complete my Information Systems degree', text: 'Graduate from KBTU in 2028.' },
+      { tag: 'Career', title: 'Internship and job', text: 'Find an internship and then a job. My goal is to work at one of the Big Four companies.' }
     ]
   },
 
@@ -160,7 +164,6 @@ window.I18N.en = {
     lead: 'The best way to contact me is by e-mail. I usually reply within a few days.',
     emailLabel: 'E-mail',
     githubLabel: 'GitHub',
-    linkedinLabel: 'LinkedIn',
     privacyTitle: 'Privacy',
     privacyText: 'This is a personal portfolio website. It does not use cookies, analytics or tracking, and it does not collect any personal data from visitors. Your browser only stores your chosen language (in local storage) so that the site opens in the same language next time. All information on this site is published by me voluntarily. If you would like something about you removed, please contact me by e-mail.'
   },

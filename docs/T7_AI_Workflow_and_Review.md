@@ -1,10 +1,10 @@
 # TSIS #01 — Vibe-Coded Personal Website
 ## Task 7. Repository, AI Workflow and Agentic Code Review
 
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **Vibe-coding platform / tool:** Claude Code (Claude desktop app, Code tab)
 **Model:** Claude Opus 5.5 (`claude-opus-5-5`), shown in the app
-**Repository:** `https://github.com/[username]/[repo]` *(fill in)*
+**Repository:** `https://github.com/AssetNurdila/[repo]` *(fill in)*
 
 > This file summarises the exchanges. `03_AI_Evidence.pdf` must contain the **exact prompts and complete responses**. Export them from the app (session transcript), then add your own evaluation from §3.
 

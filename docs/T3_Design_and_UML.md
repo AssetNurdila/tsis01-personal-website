@@ -1,7 +1,7 @@
 # TSIS #01 — Vibe-Coded Personal Website
 ## Task 3. Software Design and UML Models
 
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **Version:** 1.0
 **Related requirements:** FR-01 … FR-12, NFR-01 … NFR-09
 
@@ -46,12 +46,12 @@ flowchart TD
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
-│ ✦ [Your Name]   Home Education Subjects Activities Projects Plans Contact│
+│ ✦ Asset Nurdilla   Home Education Subjects Activities Projects Plans Contact│
 │                                                       [ҚАЗ][РУС][ENG]    │
 ├──────────────────────────────────────────────────────────────────────────┤
 │                                                                          │
 │   ┌──────────┐   HELLO, I'M                                              │
-│   │  avatar  │   [Your Name]                                             │
+│   │  avatar  │   Asset Nurdilla                                             │
 │   │  (svg)   │   [Major] student at KBTU                                 │
 │   └──────────┘                                                           │
 │                  Short introduction, 2–4 sentences …                     │
@@ -66,7 +66,7 @@ flowchart TD
 │   │ Projects   │ │ Plans      │ │ Contact    │                           │
 │   └────────────┘ └────────────┘ └────────────┘                           │
 ├──────────────────────────────────────────────────────────────────────────┤
-│ © 2026 [Your Name] · Privacy                                             │
+│ © 2026 Asset Nurdilla · Privacy                                             │
 └──────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -94,14 +94,14 @@ flowchart TD
 
 ```
 ┌──────────────────────────┐        ┌──────────────────────────┐
-│ ✦ [Your Name]       [☰] │        │ ✦ [Your Name]       [✕] │
+│ ✦ Asset Nurdilla       [☰] │        │ ✦ Asset Nurdilla       [✕] │
 │ [ҚАЗ][РУС][ENG]          │        │ [ҚАЗ][РУС][ENG]          │
 ├──────────────────────────┤        ├──────────────────────────┤
 │      ┌────────┐          │        │  Home                    │
 │      │ avatar │          │        │  Education               │
 │      └────────┘          │        │  Subjects                │
 │  HELLO, I'M              │        │  Activities              │
-│  [Your Name]             │        │  Projects                │
+│  Asset Nurdilla             │        │  Projects                │
 │  [Major] student at KBTU │        │  Plans                   │
 │  Intro text …            │        │  Contact                 │
 │  [ See my projects ]     │        │                          │

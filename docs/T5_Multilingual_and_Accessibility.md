@@ -1,7 +1,7 @@
 # TSIS #01 — Vibe-Coded Personal Website
 ## Task 5. Multilingual and Accessible Experience
 
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **Related requirements:** FR-02, FR-03, NFR-03, NFR-09, AC-03, AC-04, AC-05, AC-15, AC-16
 
 ---

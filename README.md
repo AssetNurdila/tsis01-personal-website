@@ -3,7 +3,7 @@
 A personal portfolio website in **Kazakh, Russian and English**, built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
 
 - **Live site:** `https://[your-subdomain].freedev.app` *(fill in after deployment)*
-- **Author:** [Your Name] · [Major], KBTU
+- **Author:** Asset Nurdilla · Information Systems, KBTU
 - **Stack:** HTML5, CSS3, vanilla JavaScript — no frameworks, no build step, no database
 
 ## Repository map
@@ -54,7 +54,7 @@ node tests/check.mjs --release
 1. Open `site/assets/js/lang/en.js`, `ru.js` and `kk.js`.
 2. Replace every `[placeholder]` with your own truthful text, in **all three** files.
 3. To add a subject or project, add an item to the same array in all three files.
-4. In the HTML files, replace the English fallback name `[Your Name]` and the contact links in `contact.html`.
+4. The HTML files keep English fallback text (shown when JavaScript is off). If you change the name, the intro or the contact links, update them in the HTML too.
 5. Run `node tests/check.mjs --release` and fix anything it reports.
 
 ## Deployment (InfinityFree)
@@ -79,4 +79,4 @@ node tests/check.mjs --release
 
 ## Licence
 
-Code: MIT © 2026 [Your Name]. Personal content (text, photos) © [Your Name], all rights reserved. See [LICENSES.md](LICENSES.md).
+Code: MIT © 2026 Asset Nurdilla. Personal content (text, photos) © Asset Nurdilla, all rights reserved. See [LICENSES.md](LICENSES.md).

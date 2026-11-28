@@ -1,11 +1,11 @@
 TSIS #01 — Vibe-Coded Personal Website — Demo information
-Student: [Full name], [Major], KBTU
+Student: Asset Nurdilla, Information Systems, KBTU
 
 Public HTTPS URL:     https://[subdomain].freedev.app
 Language direct links: https://[subdomain].freedev.app/?lang=kk
                        https://[subdomain].freedev.app/?lang=ru
                        https://[subdomain].freedev.app/?lang=en
-Repository:           https://github.com/[username]/[repo]
+Repository:           https://github.com/AssetNurdila/[repo]
 Final commit ID:      [output of: git rev-parse --short HEAD]
 Release tag:          v1.0
 Launch date:          [dd.mm.2026]

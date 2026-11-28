@@ -1,7 +1,7 @@
 # TSIS #01 — Vibe-Coded Personal Website
 ## Task 8. Deployment, Launch Evidence and Reflection
 
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 
 ---
 
@@ -30,7 +30,7 @@
 | Launch date | [dd.mm.2026] |
 | Release tag | `v1.0` |
 | Final commit ID | `[git rev-parse --short HEAD]` |
-| Repository | `https://github.com/[username]/[repo]` |
+| Repository | `https://github.com/AssetNurdila/[repo]` |
 
 **Screenshots to attach** (from the *deployed* site, not localhost):
 

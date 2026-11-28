@@ -1,7 +1,7 @@
 # TSIS #01 — Vibe-Coded Personal Website
 ## Task 6. Testing, Security and Quality Improvement
 
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **Test environment (local):** macOS, Python `http.server` on `localhost:8765`, Chromium-based browser pane in the Claude desktop app, Node.js v20.20.2
 **Test date (local run):** 28.11.2026
 
@@ -37,7 +37,7 @@ Result legend: ✅ PASS · ❌ FAIL · ⚠️ WARN · ⬜ PENDING (must be run b
 | T-20 | HTTPS (deployed) | Open `http://<subdomain>` | Redirects 301 to `https://`; padlock shown | | ⬜ |
 | T-21 | 404 (deployed) | Open `https://<subdomain>/nope` | Custom 404 page in the current language with link to Home | | ⬜ |
 | T-22 | Assets (deployed) | DevTools → Network on every page | No 404 responses for CSS/JS/SVG | | ⬜ |
-| T-23 | Contact links (deployed) | Click e-mail, GitHub, LinkedIn | Mail client opens with the correct address; profiles open in a new tab | | ⬜ |
+| T-23 | Contact links (deployed) | Click e-mail and GitHub | Mail client opens with the correct address; profiles open in a new tab | | ⬜ |
 | T-24 | Lighthouse | Chrome DevTools → Lighthouse (mobile) on Home and Projects | Accessibility ≥ 90, Performance ≥ 85 | | ⬜ |
 | T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | Chromium local ✅; others | ⬜ |
 | T-26 | User test | Another person completes the tasks in §4 | All tasks done in ≤ 2 clicks without help | | ⬜ |

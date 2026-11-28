@@ -2,7 +2,7 @@
 ## Task 1. Requirements Baseline and Agile Plan
 
 **Course:** Software Engineering
-**Student:** [Full name] · [Major], KBTU
+**Student:** Asset Nurdilla · Information Systems, KBTU
 **Version:** 1.0 (baseline before code generation)
 **Date:** [dd.mm.2026]
 
@@ -177,7 +177,7 @@ The website is built through a documented vibe-coding workflow: I write the requ
 ### US-07 — Safe contact
 **As a** recruiter, **I want** a clear way to contact the student **so that** I can offer an internship.
 
-- **AC-13** — *Given* I open the Contact page, *when* it loads, *then* I see professional links (e-mail / LinkedIn / GitHub) and no phone number or home address.
+- **AC-13** — *Given* I open the Contact page, *when* it loads, *then* I see professional links (e-mail / GitHub) and no phone number or home address.
 - **AC-14** — *Given* I open the Contact page, *when* I read it, *then* I find a short privacy statement explaining what data the website collects (none) and what is published.
 
 ### US-08 — Accessibility
