@@ -28,8 +28,8 @@
 |------|-------|
 | Public HTTPS URL | `https://assetnurdilla.site.je` |
 | Launch date | 28.11.2026 |
-| Release tag | `v1.0` |
-| Final commit ID | `6bbd6d4` (tag `v1.0`) |
+| Release tag | `v1.1` (first launch: `v1.0`) |
+| Final commit ID | `0a2dc20` (tag `v1.1`) |
 | Repository | `https://github.com/AssetNurdila/tsis01-personal-website` |
 
 **Screenshots to attach** (from the *deployed* site, not localhost):
