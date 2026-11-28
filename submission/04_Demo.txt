@@ -1,0 +1,22 @@
+TSIS #01 — Vibe-Coded Personal Website — Demo information
+Student: [Full name], [Major], KBTU
+
+Public HTTPS URL:     https://[subdomain].freedev.app
+Language direct links: https://[subdomain].freedev.app/?lang=kk
+                       https://[subdomain].freedev.app/?lang=ru
+                       https://[subdomain].freedev.app/?lang=en
+Repository:           https://github.com/[username]/[repo]
+Final commit ID:      [output of: git rev-parse --short HEAD]
+Release tag:          v1.0
+Launch date:          [dd.mm.2026]
+Vibe-coding tool:     Claude Code (Claude desktop app), model Claude Opus 5.5
+
+Test credentials:     Not applicable. The website has no login (authentication is out of scope, EX-01).
+
+Known limitations:
+- Translation is done in the browser: search engines mainly index the English text,
+  and the lists (subjects, projects, activities, timeline) need JavaScript.
+- InfinityFree free plan: daily resource limits, possible slow responses, ads in the
+  control panel, shared parent domain (no HSTS preload), restricted outgoing mail.
+- No contact form by design; contact is by e-mail and profile links.
+- [Add any test from T6 that is still PENDING or FAILED, e.g. not tested on Safari < 14.]
