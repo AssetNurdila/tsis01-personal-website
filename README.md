@@ -1,4 +1,4 @@
-# Trilingual Personal Website — TSIS #01 (Software Engineering, KBTU)
+# Multilingual Personal Website — TSIS #01 (Software Engineering, KBTU)
 
 A personal portfolio website in **Kazakh, Russian and English** (required) plus **Uzbek** (additional), built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
 
