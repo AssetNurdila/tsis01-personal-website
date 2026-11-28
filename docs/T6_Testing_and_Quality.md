@@ -32,7 +32,7 @@ Result legend: ✅ PASS · ❌ FAIL · ⚠️ WARN · ⬜ PENDING (must be run b
 | T-15 | Kazakh/Cyrillic glyphs | Visual check of ә ғ қ ң ө ұ ү һ і in light and dark mode | No boxes or wrong letters | Correct locally | ✅ local · ⬜ deployed |
 | T-16 | Themes | View in light and dark colour scheme | Readable in both | Verified with screenshots | ✅ |
 | T-17 | Console errors | Read browser console on all tested pages | No errors | "No console logs" | ✅ |
-| T-18 | Placeholders | A9 / `--release` | No `[...]` left | 54–55 placeholders per dictionary | ⚠️ (blocks release) |
+| T-18 | Placeholders | A9 / `--release` | No `[...]` left | First run: 54–55 placeholders per dictionary (WARN). After the content was filled in: 0, `--release` exits 0 | ✅ |
 | T-19 | Forms | — | The site has **no forms** by design (EX-04). Contact is via links; test T-23 covers them. | N/A | — |
 | T-20 | HTTPS (deployed) | Open `http://<subdomain>` | Redirects 301 to `https://`; padlock shown | | ⬜ |
 | T-21 | 404 (deployed) | Open `https://<subdomain>/nope` | Custom 404 page in the current language with link to Home | | ⬜ |
@@ -42,28 +42,28 @@ Result legend: ✅ PASS · ❌ FAIL · ⚠️ WARN · ⬜ PENDING (must be run b
 | T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | Chromium local ✅; others | ⬜ |
 | T-26 | User test | Another person completes the tasks in §4 | All tasks done in ≤ 2 clicks without help | | ⬜ |
 
-**Executed so far:** 17 tests (T-01 … T-17) with real results. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, error handling and security. Deployed-site, Lighthouse, cross-browser and user tests (T-20 … T-26) must be run after deployment.
+**Executed so far:** 18 tests (T-01 … T-18) with real results. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, error handling and security. Deployed-site, Lighthouse, cross-browser and user tests (T-20 … T-26) must be run after deployment.
 
 ---
 
 ## 2. Automated Checks (`tests/check.mjs`)
 
-Output of the local run on 28.11.2026:
+Output of `node tests/check.mjs --release` on 28.11.2026 (after content, Uzbek added; A1–A2 cover KZ, RU, EN, UZ):
 
 ```
-A1   PASS  All three dictionaries have identical keys and list lengths
-A2   PASS  Every translation key used by pages and scripts exists in KZ, RU and EN
+A1   PASS  All dictionaries (KZ, RU, EN, UZ) have identical keys and list lengths
+A2   PASS  Every translation key used by pages and scripts exists in KZ, RU, EN and UZ
 A3   PASS  Every page has lang, UTF-8, viewport, title, description, one h1, skip link, menu and language switch
 A4   PASS  All internal links and assets exist (no broken links / missing assets)
 A5   PASS  All images have translated alternative text
 A6   PASS  External links use HTTPS and rel="noopener noreferrer"
 A7   PASS  No phone numbers, IIN, passwords, keys or addresses in published files
 A8   PASS  Scripts do not use innerHTML, eval or document.write (XSS-safe rendering)
-A9   WARN  No placeholder text left ([...])
-8 passed, 1 warning(s), 0 failed
+A9   PASS  No placeholder text left ([...])
+9 passed, 0 warning(s), 0 failed
 ```
 
-Re-run it after filling in your content, with `--release`, and paste the new output here.
+Re-run it after every change and before deployment.
 
 ---
 
@@ -76,11 +76,11 @@ Re-run it after filling in your content, with `--release`, and paste the new out
 | AC-03 | US-02 | FR-02 | T-02 | ✅ |
 | AC-04 | US-02 | FR-03 | T-03 | ✅ |
 | AC-05 | US-02 | FR-02, NFR-03 | T-04, A3 | ✅ |
-| AC-06 | US-03 | FR-04, NFR-04 | T-01, T-11 (content check after placeholders are filled) | ⚠️ needs real content |
-| AC-07 | US-04 | FR-05 | T-05, T-18 | ⚠️ needs real content |
+| AC-06 | US-03 | FR-04, NFR-04 | T-01, T-11, T-18 | ✅ |
+| AC-07 | US-04 | FR-05 | T-05, T-18 | ✅ |
 | AC-08 | US-04 | FR-07 | T-10, T-23 | ⬜ (no project links yet) |
-| AC-09 | US-05 | FR-06 | T-01 (three titled groups render) | ✅ structure · ⚠️ content |
-| AC-10 | US-05 | FR-08 | T-01 | ✅ structure · ⚠️ content |
+| AC-09 | US-05 | FR-06 | T-01 (three titled groups render) | ✅ |
+| AC-10 | US-05 | FR-08 | T-01 | ✅ |
 | AC-11 | US-06 | NFR-01 | T-06 | ✅ |
 | AC-12 | US-06 | FR-10 | T-07 | ✅ |
 | AC-13 | US-07 | FR-09, NFR-04 | T-11, T-23 | ✅ privacy · ⬜ links |

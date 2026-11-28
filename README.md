@@ -49,6 +49,15 @@ Run the release check, which also fails on leftover `[placeholder]` text:
 node tests/check.mjs --release
 ```
 
+## Submission files
+
+| File | How it is made |
+|------|----------------|
+| `submission/01_Report.pdf` | Run `cd tools && npm install` once, then `node tools/build-report.mjs` (needs Google Chrome). Rebuild after you fill in the deployment results in T6/T8. |
+| `submission/05_presentation.pptx` | `node tools/build-presentation.cjs`. The committed file already has the theme colours applied; a rebuild without the theme step falls back to Office's default palette. |
+| `submission/04_Demo.txt` | Edit by hand after deployment. |
+| `03_AI_Evidence.pdf` | Export the full AI conversation (exact prompts and responses) from the AI tool, then add your evaluation from T7 §3. |
+
 ## How to edit content
 
 1. Open `site/assets/js/lang/en.js`, `ru.js` and `kk.js`.

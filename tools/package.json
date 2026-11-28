@@ -1,0 +1,14 @@
+{
+  "name": "tsis01-tools",
+  "private": true,
+  "description": "Dev-only build tools for the report PDF and presentation (not deployed)",
+  "scripts": {
+    "report": "node build-report.mjs",
+    "presentation": "node build-presentation.cjs"
+  },
+  "devDependencies": {
+    "marked": "^18.3.0",
+    "mermaid": "^11.17.2",
+    "pptxgenjs": "^4.0.1"
+  }
+}
