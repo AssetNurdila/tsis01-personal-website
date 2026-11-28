@@ -29,7 +29,7 @@
 | Public HTTPS URL | `https://assetnurdilla.site.je` |
 | Launch date | 28.11.2026 |
 | Release tag | `v1.0` |
-| Final commit ID | `[git rev-parse --short HEAD]` |
+| Final commit ID | `6bbd6d4` (tag `v1.0`) |
 | Repository | `https://github.com/AssetNurdila/[repo]` |
 
 **Screenshots to attach** (from the *deployed* site, not localhost):
