@@ -1,6 +1,6 @@
 # Trilingual Personal Website — TSIS #01 (Software Engineering, KBTU)
 
-A personal portfolio website in **Kazakh, Russian and English**, built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
+A personal portfolio website in **Kazakh, Russian and English** (required) plus **Uzbek** (additional), built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
 
 - **Live site:** `https://[your-subdomain].freedev.app` *(fill in after deployment)*
 - **Author:** Asset Nurdilla · Information Systems, KBTU
@@ -19,7 +19,7 @@ A personal portfolio website in **Kazakh, Russian and English**, built with a do
 │       └── js/
 │           ├── i18n.js       language detection, switching, persistence
 │           ├── main.js       menu, active link, list rendering, reveal, e-mail
-│           └── lang/         en.js · ru.js · kk.js  ← ALL TEXT CONTENT LIVES HERE
+│           └── lang/         en.js · ru.js · kk.js · uz.js ← ALL TEXT CONTENT LIVES HERE
 ├── tests/check.mjs           automated checks (Node 18+, no dependencies)
 ├── docs/                     T1–T8 report sections + diagrams/*.mmd (Mermaid)
 ├── submission/04_Demo.txt    public URL, commit, limitations

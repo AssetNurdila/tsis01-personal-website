@@ -23,6 +23,17 @@
 
 ---
 
+### 1.1 Additional language: Uzbek
+
+The brief encourages extra languages beyond the three required ones. **Uzbek (`uz`, Latin script, the official alphabet)** was added as a fourth language in `site/assets/js/lang/uz.js`:
+
+- It has the same keys and list lengths as KZ/RU/EN (test A1 now checks all four).
+- The UZB button follows ҚАЗ · РУС · ENG, with `aria-label="O‘zbekcha"` and `lang="uz"`.
+- Browsers set to Uzbek open the site in Uzbek automatically.
+- It uses the correct letters o‘ and g‘ (U+2018) and the apostrophe ’ (U+2019).
+- Tested locally: the switch on `education.html` keeps the page; title, timeline and menu label are in Uzbek; there is no horizontal scroll at 360 px.
+- ⬜ A native Uzbek speaker should proofread `uz.js` before launch.
+
 ## 2. Switching Without Getting Lost
 
 - The language switch (ҚАЗ · РУС · ENG) is in the header of **every** page, including 404.

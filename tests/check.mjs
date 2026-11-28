@@ -12,7 +12,7 @@ import vm from 'node:vm';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'site');
 const RELEASE = process.argv.includes('--release');
-const LANGS = ['en', 'ru', 'kk'];
+const LANGS = ['en', 'ru', 'kk', 'uz'];
 const results = [];
 
 function record(id, name, ok, details = [], level = 'FAIL') {
@@ -47,12 +47,12 @@ function lookup(dict, key) {
 {
   const base = new Set(shape(dicts.en));
   const details = [];
-  for (const lang of ['ru', 'kk']) {
+  for (const lang of ['ru', 'kk', 'uz']) {
     const other = new Set(shape(dicts[lang]));
     for (const k of base) if (!other.has(k)) details.push(`${lang} is missing ${k}`);
     for (const k of other) if (!base.has(k)) details.push(`${lang} has extra ${k}`);
   }
-  record('A1', 'All three dictionaries have identical keys and list lengths', details.length === 0, details);
+  record('A1', 'All dictionaries (KZ, RU, EN, UZ) have identical keys and list lengths', details.length === 0, details);
 }
 
 // ---------- read pages ----------
@@ -77,7 +77,7 @@ const attrs = (src, re) => [...src.matchAll(re)].map(m => m[1]);
   for (const key of ['ui.menuOpen', 'ui.menuClose', 'ui.newTab', 'projects.techLabel', 'projects.open']) {
     for (const lang of LANGS) if (lookup(dicts[lang], key) === undefined) details.push(`JS key "${key}" missing in ${lang}`);
   }
-  record('A2', 'Every translation key used by pages and scripts exists in KZ, RU and EN', details.length === 0, details);
+  record('A2', 'Every translation key used by pages and scripts exists in KZ, RU, EN and UZ', details.length === 0, details);
 }
 
 // ---------- A3: page structure ----------
@@ -92,7 +92,7 @@ const attrs = (src, re) => [...src.matchAll(re)].map(m => m[1]);
       'meta description': /<meta name="description"[^>]+data-i18n-attr="content:meta\./,
       'skip link': /class="skip-link" href="#main"/,
       'main#main': /<main id="main"/,
-      'language switch (3 buttons)': /data-lang="kk"[\s\S]*data-lang="ru"[\s\S]*data-lang="en"/,
+      'language switch (4 buttons)': /data-lang="kk"[\s\S]*data-lang="ru"[\s\S]*data-lang="en"[\s\S]*data-lang="uz"/,
       'menu button with aria-controls': /class="menu-toggle"[^>]*aria-controls="site-nav"/
     };
     for (const [label, re] of Object.entries(need)) if (!re.test(src)) details.push(`${page}: missing ${label}`);

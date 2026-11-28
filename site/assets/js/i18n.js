@@ -12,7 +12,7 @@
 (function () {
   'use strict';
 
-  var SUPPORTED = ['kk', 'ru', 'en'];
+  var SUPPORTED = ['kk', 'ru', 'en', 'uz'];
   var DEFAULT_LANG = 'en';
   var STORAGE_KEY = 'site-lang';
   var dictionaries = window.I18N || {};
