@@ -129,7 +129,7 @@ window.I18N.ru = {
         title: 'Многоязычный личный сайт',
         text: 'Этот сайт. Требования, дизайн и тесты подготовлены мной; первая версия сгенерирована с помощью ИИ-ассистента, каждый файл проверен вручную, сайт размещён на InfinityFree с HTTPS. Работает на казахском, русском, английском и узбекском языках.',
         tech: ['HTML', 'CSS', 'JavaScript', 'Mermaid UML', 'InfinityFree'],
-        link: '',
+        link: 'https://github.com/AssetNurdila/tsis01-personal-website',
         linkLabel: 'Исходный код'
       },
       {

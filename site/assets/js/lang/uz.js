@@ -129,7 +129,7 @@ window.I18N.uz = {
         title: 'Ko‘p tilli shaxsiy sayt',
         text: 'Ushbu sayt. Talablar, dizayn va testlarni o‘zim yozdim, birinchi versiyasini sun’iy intellekt yordamchisi bilan yaratdim, har bir faylni tekshirdim va InfinityFree xostingiga HTTPS orqali joylashtirdim. Sayt qozoq, rus, ingliz va o‘zbek tillarida ishlaydi.',
         tech: ['HTML', 'CSS', 'JavaScript', 'Mermaid UML', 'InfinityFree'],
-        link: '',
+        link: 'https://github.com/AssetNurdila/tsis01-personal-website',
         linkLabel: 'Manba kodi'
       },
       {

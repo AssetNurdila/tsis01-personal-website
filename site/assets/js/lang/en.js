@@ -129,7 +129,7 @@ window.I18N.en = {
         title: 'Multilingual personal website',
         text: 'This website. I wrote the requirements, design and tests, generated the first version with an AI coding assistant, reviewed every file, and deployed it on InfinityFree with HTTPS. It works in Kazakh, Russian, English and Uzbek.',
         tech: ['HTML', 'CSS', 'JavaScript', 'Mermaid UML', 'InfinityFree'],
-        link: '',
+        link: 'https://github.com/AssetNurdila/tsis01-personal-website',
         linkLabel: 'Source code'
       },
       {

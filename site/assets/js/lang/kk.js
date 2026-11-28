@@ -129,7 +129,7 @@ window.I18N.kk = {
         title: 'Көптілді жеке сайт',
         text: 'Осы сайт. Талаптарды, дизайнды және тесттерді өзім жаздым, алғашқы нұсқасын жасанды интеллект көмекшісімен жасадым, әр файлды тексердім және InfinityFree хостингіне HTTPS арқылы орналастырдым. Сайт қазақ, орыс, ағылшын және өзбек тілдерінде жұмыс істейді.',
         tech: ['HTML', 'CSS', 'JavaScript', 'Mermaid UML', 'InfinityFree'],
-        link: '',
+        link: 'https://github.com/AssetNurdila/tsis01-personal-website',
         linkLabel: 'Бастапқы код'
       },
       {
