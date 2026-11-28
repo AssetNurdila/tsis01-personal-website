@@ -166,7 +166,7 @@ window.I18N.uz = {
     emailLabel: 'Elektron pochta',
     githubLabel: 'GitHub',
     privacyTitle: 'Maxfiylik',
-    privacyText: 'Bu shaxsiy portfolio sayti. Sayt cookie fayllari, analitika yoki kuzatuv vositalaridan foydalanmaydi va tashrif buyuruvchilarning shaxsiy ma’lumotlarini to‘plamaydi. Keyingi safar sayt o‘sha tilda ochilishi uchun brauzeringiz faqat tanlangan tilni (local storage’da) saqlaydi. Saytdagi barcha ma’lumotlar men tomonimdan ixtiyoriy ravishda e’lon qilingan. Agar siz haqingizdagi ma’lumot o‘chirilishini istasangiz, menga elektron pochta orqali yozing.'
+    privacyText: 'Bu shaxsiy portfolio sayti. Saytning o‘zi analitika, kuzatuv vositalari yoki o‘z cookie fayllaridan foydalanmaydi va tashrif buyuruvchilarning shaxsiy ma’lumotlarini to‘plamaydi. Xosting provayderi (InfinityFree) botlardan himoya qilish uchun bitta texnik xavfsizlik cookie faylini (__test) o‘rnatadi; u kuzatuv uchun ishlatilmaydi. Keyingi safar sayt o‘sha tilda ochilishi uchun brauzeringiz faqat tanlangan tilni (local storage’da) saqlaydi. Saytdagi barcha ma’lumotlar men tomonimdan ixtiyoriy ravishda e’lon qilingan. Agar siz haqingizdagi ma’lumot o‘chirilishini istasangiz, menga elektron pochta orqali yozing.'
   },
 
   notFound: {

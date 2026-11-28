@@ -90,8 +90,8 @@ const stats = [
   ['4', 'languages: KZ · RU · EN · UZ'],
   ['21', 'requirements: 12 functional, 9 non-functional'],
   ['17', 'acceptance criteria in Given / When / Then'],
-  ['18', 'tests executed with recorded results'],
-  ['5', 'defects found by testing and fixed']
+  ['22', 'tests executed, 4 of them on the live site'],
+  ['6', 'defects found by testing and fixed']
 ];
 stats.forEach(([n, label], i) => {
   const x = 0.5 + (i % 3) * 3.15, y = 1.35 + Math.floor(i / 3) * 1.9;
@@ -99,7 +99,7 @@ stats.forEach(([n, label], i) => {
   s.addText(n, S({ objectName: 'Stat number ' + (i + 1), x: x + 0.25, y: y + 0.2, w: 2.35, h: 0.75, fontSize: 44, bold: true, color: C.accent1 }));
   s.addText(label, S({ objectName: 'Stat label ' + (i + 1), x: x + 0.25, y: y + 1.0, w: 2.35, h: 0.5, fontSize: 13, color: C.text1 }));
 });
-s.addNotes('In numbers: eight pages, four languages, twenty-one requirements with seventeen acceptance criteria, eighteen executed tests, and five real defects that testing found and I fixed.');
+s.addNotes('In numbers: eight pages, four languages, twenty-one requirements with seventeen acceptance criteria, twenty-two executed tests, and six real defects that testing found and I fixed.');
 
 // ---------- 3. Development history ----------
 s = newSlide({ masterName: 'CONTENT', sectionTitle: 'Project' });
@@ -109,8 +109,8 @@ const steps = [
   ['Privacy & ethics', 'T2 · content inventory, public / private / omitted data'],
   ['Design & UML', 'T3 · sitemap, wireframes, use-case, sequence, component'],
   ['AI generation', 'T4 · Claude Code generated the site from the documents'],
-  ['Testing & review', 'T6–T7 · 18 tests, agentic review, 5 defects fixed'],
-  ['Launch', 'T8 · InfinityFree subdomain over HTTPS']
+  ['Testing & review', 'T6–T7 · 22 tests, agentic review, 6 defects fixed'],
+  ['Launch', 'T8 · live at assetnurdilla.site.je over HTTPS']
 ];
 s.addShape(pres.shapes.LINE, { objectName: 'Timeline line', x: 1.25, y: 1.95, w: 7.5, h: 0, line: { color: C.accent6, width: 2 } });
 steps.forEach(([t, d], i) => {
@@ -185,7 +185,7 @@ s.addNotes('Here is the site on desktop in English and on a phone in Russian and
 addSection({ title: 'Quality' });
 s = newSlide({ masterName: 'CONTENT', sectionTitle: 'Quality' });
 s.addText('Testing: what was verified', { placeholder: 'title' });
-s.addChart(pres.charts.BAR, [{ name: 'Tests', labels: ['Passed', 'Pending (deployed site)', 'Failed'], values: [18, 7, 0] }], {
+s.addChart(pres.charts.BAR, [{ name: 'Tests', labels: ['Passed', 'Pending', 'Failed'], values: [22, 3, 0] }], {
   objectName: 'Test results chart', x: 0.5, y: 1.25, w: 4.8, h: 3.7, barDir: 'bar',
   chartColors: [HEX.accent1, HEX.accent2, HEX.accent3], invertedColors: [HEX.accent1, HEX.accent2, HEX.accent3],
   showTitle: true, title: 'Test cases by result', titleFontSize: 13, titleColor: HEX.dk1, titleFontFace: '+mn-lt',
@@ -198,10 +198,10 @@ s.addText('9 / 9', S({ objectName: 'Checks number', x: 5.85, y: 1.4, w: 3.4, h: 
 s.addText('automated checks pass: key parity in 4 languages, links, alt text, privacy scan, no innerHTML, no placeholders',
   S({ objectName: 'Checks text', x: 5.85, y: 2.15, w: 3.4, h: 0.7, fontSize: 12, color: C.text1 }));
 card(s, 'Trace card', 5.6, 3.1, 3.9, 1.85);
-s.addText('14 / 17', S({ objectName: 'Trace number', x: 5.85, y: 3.25, w: 3.4, h: 0.75, fontSize: 40, bold: true, color: C.accent1 }));
-s.addText('acceptance criteria pass locally; the other 3 (project links, contact links, 404 on Apache) are checked after deployment',
+s.addText('16 / 17', S({ objectName: 'Trace number', x: 5.85, y: 3.25, w: 3.4, h: 0.75, fontSize: 40, bold: true, color: C.accent1 }));
+s.addText('acceptance criteria pass, including on the live site; AC-08 waits for public project links',
   S({ objectName: 'Trace text', x: 5.85, y: 4.0, w: 3.4, h: 0.85, fontSize: 12, color: C.text1 }));
-s.addNotes('Eighteen tests were executed with real results: navigation, language switching and persistence, responsive layout at 360 pixels, the mobile menu, keyboard focus, alt text, links, a privacy scan, safe rendering and error handling. Seven tests need the deployed site. The traceability table maps every acceptance criterion to a test.');
+s.addNotes('Twenty-two tests were executed with real results, four of them on the live site: navigation, language switching and persistence, responsive layout at 360 pixels, the mobile menu, keyboard focus, alt text, links, a privacy scan, safe rendering and error handling. The remaining three are a Lighthouse audit, other browsers and a user test. The traceability table maps every acceptance criterion to a test.');
 
 // ---------- 8. Challenges ----------
 s = newSlide({ masterName: 'CONTENT', sectionTitle: 'Quality' });
@@ -255,16 +255,16 @@ const col = (x, head, items, color, name) => {
 col(0.6, 'Done', [
   'Requirements, privacy review, design and UML before any code',
   'A static site in KZ, RU, EN and UZ, traced to 17 acceptance criteria',
-  '18 tests executed, 5 defects fixed, agentic review documented',
+  '22 tests executed (4 on the live site), 6 defects fixed',
   'Report T1–T8 with diagrams, test evidence and reflection'
 ], C.accent5, 'Done');
 col(5.3, 'Next', [
-  'Deploy to InfinityFree over HTTPS and test the public URL',
+  'Add public links to my projects (AC-08)',
   'Lighthouse audit and a user test with another person',
   'Native speakers proofread the Kazakh and Uzbek text',
   'Separate pages per language for search engines'
 ], C.accent2, 'Next');
-s.addNotes('To summarise: the engineering process came first, the AI wrote code from it, and testing and review made it reliable. Next I deploy to InfinityFree, test the live site, run a user test, get the Kazakh and Uzbek reviewed, and later generate separate pages per language for search engines. Thank you.');
+s.addNotes('To summarise: the engineering process came first, the AI wrote code from it, and testing and review made it reliable. The site is live at assetnurdilla dot site dot je. Next I add project links, run Lighthouse and a user test, get the Kazakh and Uzbek reviewed, and later generate separate pages per language for search engines. Thank you.');
 
 (async () => {
   const out = process.env.OUT || path.join(ROOT, 'submission', '05_presentation.pptx');

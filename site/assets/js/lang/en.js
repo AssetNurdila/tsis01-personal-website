@@ -166,7 +166,7 @@ window.I18N.en = {
     emailLabel: 'E-mail',
     githubLabel: 'GitHub',
     privacyTitle: 'Privacy',
-    privacyText: 'This is a personal portfolio website. It does not use cookies, analytics or tracking, and it does not collect any personal data from visitors. Your browser only stores your chosen language (in local storage) so that the site opens in the same language next time. All information on this site is published by me voluntarily. If you would like something about you removed, please contact me by e-mail.'
+    privacyText: 'This is a personal portfolio website. The site itself does not use analytics, tracking or its own cookies, and it does not collect any personal data from visitors. The hosting provider (InfinityFree) sets one technical security cookie (__test) to block bots; it is not used for tracking. Your browser only stores your chosen language (in local storage) so that the site opens in the same language next time. All information on this site is published by me voluntarily. If you would like something about you removed, please contact me by e-mail.'
   },
 
   notFound: {

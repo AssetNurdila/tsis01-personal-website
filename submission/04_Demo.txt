@@ -1,14 +1,15 @@
 TSIS #01 — Vibe-Coded Personal Website — Demo information
 Student: Asset Nurdilla, Information Systems, KBTU
 
-Public HTTPS URL:     https://[subdomain].freedev.app
-Language direct links: https://[subdomain].freedev.app/?lang=kk
-                       https://[subdomain].freedev.app/?lang=ru
-                       https://[subdomain].freedev.app/?lang=en
+Public HTTPS URL:     https://assetnurdilla.site.je
+Language direct links: https://assetnurdilla.site.je/?lang=kk
+                       https://assetnurdilla.site.je/?lang=ru
+                       https://assetnurdilla.site.je/?lang=en
+                       https://assetnurdilla.site.je/?lang=uz
 Repository:           https://github.com/AssetNurdila/[repo]
 Final commit ID:      [output of: git rev-parse --short HEAD]
 Release tag:          v1.0
-Launch date:          [dd.mm.2026]
+Launch date:          28.11.2026
 Vibe-coding tool:     Claude Code (Claude desktop app), model Claude Opus 5.5
 
 Test credentials:     Not applicable. The website has no login (authentication is out of scope, EX-01).
@@ -19,4 +20,7 @@ Known limitations:
 - InfinityFree free plan: daily resource limits, possible slow responses, ads in the
   control panel, shared parent domain (no HSTS preload), restricted outgoing mail.
 - No contact form by design; contact is by e-mail and profile links.
+- InfinityFree sets a technical anti-bot cookie (__test) and briefly shows a JavaScript
+  check on the first visit; command-line clients (curl) without a browser are blocked.
+  The privacy statement mentions this cookie.
 - [Add any test from T6 that is still PENDING or FAILED, e.g. not tested on Safari < 14.]

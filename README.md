@@ -2,7 +2,7 @@
 
 A personal portfolio website in **Kazakh, Russian and English** (required) plus **Uzbek** (additional), built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
 
-- **Live site:** `https://[your-subdomain].freedev.app` *(fill in after deployment)*
+- **Live site:** `https://assetnurdilla.site.je`
 - **Author:** Asset Nurdilla · Information Systems, KBTU
 - **Stack:** HTML5, CSS3, vanilla JavaScript — no frameworks, no build step, no database
 

@@ -10,7 +10,7 @@
 | Step | Action | Done |
 |------|--------|------|
 | 1 | Sign up at <https://www.infinityfree.com> (free plan only; **buy nothing**) | ☐ |
-| 2 | **Hosting Accounts → Create Account** → choose a free subdomain, e.g. `[firstname-lastname].freedev.app`. Do **not** use your student ID (T2, PD-11). | ☐ |
+| 2 | **Hosting Accounts → Create Account** → choose a free subdomain, `assetnurdilla.site.je` was used. Do **not** use your student ID (T2, PD-11). | ☐ |
 | 3 | **SSL Certificates** → request the free certificate for the subdomain → wait until the status is *Active*. Do this **before** uploading `.htaccess`, otherwise the HTTPS redirect will fail. | ☐ |
 | 4 | **Manage → File Manager → `htdocs/`** → delete the default file(s) | ☐ |
 | 5 | Upload **the contents** of `site/` (not the folder itself): `index.html` … `404.html`, `.htaccess`, `assets/`. Easiest: zip the contents, then use *Upload & Unzip*. Make sure hidden `.htaccess` is included. | ☐ |
@@ -26,8 +26,8 @@
 
 | Item | Value |
 |------|-------|
-| Public HTTPS URL | `https://[subdomain].freedev.app` |
-| Launch date | [dd.mm.2026] |
+| Public HTTPS URL | `https://assetnurdilla.site.je` |
+| Launch date | 28.11.2026 |
 | Release tag | `v1.0` |
 | Final commit ID | `[git rev-parse --short HEAD]` |
 | Repository | `https://github.com/AssetNurdila/[repo]` |

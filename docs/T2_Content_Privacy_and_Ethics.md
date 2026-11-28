@@ -127,13 +127,13 @@ Likelihood and impact use a 1–3 scale (1 = low, 3 = high). Risk score = L × I
 The statement must be published in all three languages.
 
 **English**
-> **Privacy.** This is a personal portfolio website. It does not use cookies, analytics or tracking, and it does not collect any personal data from visitors. Your browser only stores your chosen language (in local storage) so that the site opens in the same language next time. All information on this site is published by me voluntarily. If you would like something about you removed, please contact me at the e-mail below.
+> **Privacy.** This is a personal portfolio website. The site itself does not use analytics, tracking or its own cookies, and it does not collect any personal data from visitors. The hosting provider (InfinityFree) sets one technical security cookie (__test) to block bots; it is not used for tracking. Your browser only stores your chosen language (in local storage) so that the site opens in the same language next time. All information on this site is published by me voluntarily. If you would like something about you removed, please contact me at the e-mail below.
 
 **Русский**
-> **Конфиденциальность.** Это личный сайт-портфолио. Сайт не использует cookie, аналитику и отслеживание и не собирает персональные данные посетителей. Ваш браузер сохраняет только выбранный язык (в local storage), чтобы при следующем визите сайт открылся на том же языке. Вся информация на сайте опубликована мной добровольно. Если вы хотите, чтобы информация о вас была удалена, напишите мне по адресу ниже.
+> **Конфиденциальность.** Это личный сайт-портфолио. Сам сайт не использует аналитику, отслеживание и собственные cookie и не собирает персональные данные посетителей. Хостинг-провайдер (InfinityFree) ставит одну техническую cookie безопасности (__test) для защиты от ботов; она не используется для отслеживания. Ваш браузер сохраняет только выбранный язык (в local storage), чтобы при следующем визите сайт открылся на том же языке. Вся информация на сайте опубликована мной добровольно. Если вы хотите, чтобы информация о вас была удалена, напишите мне по адресу ниже.
 
 **Қазақша**
-> **Құпиялылық.** Бұл — жеке портфолио сайты. Сайт cookie файлдарын, аналитиканы немесе бақылау құралдарын қолданбайды және келушілердің жеке деректерін жинамайды. Келесі жолы сайт сол тілде ашылуы үшін браузеріңіз тек таңдалған тілді (local storage-та) сақтайды. Сайттағы барлық ақпаратты мен өз еркіммен жарияладым. Егер сіз туралы ақпаратты өшіруді қаласаңыз, төмендегі электрондық пошта арқылы хабарласыңыз.
+> **Құпиялылық.** Бұл — жеке портфолио сайты. Сайттың өзі аналитиканы, бақылау құралдарын немесе өз cookie файлдарын қолданбайды және келушілердің жеке деректерін жинамайды. Хостинг провайдері (InfinityFree) боттардан қорғау үшін бір техникалық қауіпсіздік cookie файлын (__test) орнатады; ол бақылау үшін қолданылмайды. Келесі жолы сайт сол тілде ашылуы үшін браузеріңіз тек таңдалған тілді (local storage-та) сақтайды. Сайттағы барлық ақпаратты мен өз еркіммен жарияладым. Егер сіз туралы ақпаратты өшіруді қаласаңыз, төмендегі электрондық пошта арқылы хабарласыңыз.
 
 > ⚠️ Ask a native Kazakh speaker to proofread the Kazakh text before publishing (RSK-02).
 

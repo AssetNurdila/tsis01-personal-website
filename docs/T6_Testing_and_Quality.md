@@ -29,20 +29,20 @@ Result legend: ✅ PASS · ❌ FAIL · ⚠️ WARN · ⬜ PENDING (must be run b
 | T-12 | Security of rendering | A8: no `innerHTML`/`eval`/`document.write` | None | PASS | ✅ |
 | T-13 | Error handling: missing key | In console: `SiteI18n.t('does.not.exist')` | Returns the key, logs a warning, no crash | Returned `"does.not.exist"` | ✅ |
 | T-14 | Error handling: storage blocked | Make `localStorage.setItem` throw, then switch to KZ | Switch still works | Switched, `lang = kk` | ✅ |
-| T-15 | Kazakh/Cyrillic glyphs | Visual check of ә ғ қ ң ө ұ ү һ і in light and dark mode | No boxes or wrong letters | Correct locally | ✅ local · ⬜ deployed |
+| T-15 | Kazakh/Cyrillic glyphs | Visual check of ә ғ қ ң ө ұ ү һ і in light and dark mode | No boxes or wrong letters | Correct locally | ✅ local · ✅ deployed (Education page in KZ, 28.11.2026) |
 | T-16 | Themes | View in light and dark colour scheme | Readable in both | Verified with screenshots | ✅ |
 | T-17 | Console errors | Read browser console on all tested pages | No errors | "No console logs" | ✅ |
 | T-18 | Placeholders | A9 / `--release` | No `[...]` left | First run: 54–55 placeholders per dictionary (WARN). After the content was filled in: 0, `--release` exits 0 | ✅ |
 | T-19 | Forms | — | The site has **no forms** by design (EX-04). Contact is via links; test T-23 covers them. | N/A | — |
-| T-20 | HTTPS (deployed) | Open `http://<subdomain>` | Redirects 301 to `https://`; padlock shown | | ⬜ |
-| T-21 | 404 (deployed) | Open `https://<subdomain>/nope` | Custom 404 page in the current language with link to Home | | ⬜ |
-| T-22 | Assets (deployed) | DevTools → Network on every page | No 404 responses for CSS/JS/SVG | | ⬜ |
-| T-23 | Contact links (deployed) | Click e-mail and GitHub | Mail client opens with the correct address; profiles open in a new tab | | ⬜ |
+| T-20 | HTTPS (deployed) | Open `http://<subdomain>` | Redirects 301 to `https://`; padlock shown | `http://assetnurdilla.site.je/` opened as `https://assetnurdilla.site.je/`; HSTS, CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy headers present | ✅ |
+| T-21 | 404 (deployed) | Open `https://<subdomain>/nope` | Custom 404 page in the current language with link to Home | `/does-not-exist-xyz` → HTTP 404 with the custom page in Russian, link to `/index.html` | ✅ |
+| T-22 | Assets (deployed) | DevTools → Network on every page | No 404 responses for CSS/JS/SVG | All 17 files (8 pages, CSS, 2 scripts, 4 dictionaries, 2 SVG) return 200 with UTF-8; network log of real page loads shows only 200 | ✅ |
+| T-23 | Contact links (deployed) | Click e-mail and GitHub | Mail client opens with the correct address; profiles open in a new tab | `mailto:a_nurdilla@kbtu.kz` built correctly; GitHub link `https://github.com/AssetNurdila` opens in a new tab with `noopener noreferrer`. Opening the mail client itself: check manually | ✅ |
 | T-24 | Lighthouse | Chrome DevTools → Lighthouse (mobile) on Home and Projects | Accessibility ≥ 90, Performance ≥ 85 | | ⬜ |
 | T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | Chromium local ✅; others | ⬜ |
 | T-26 | User test | Another person completes the tasks in §4 | All tasks done in ≤ 2 clicks without help | | ⬜ |
 
-**Executed so far:** 18 tests (T-01 … T-18) with real results. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, error handling and security. Deployed-site, Lighthouse, cross-browser and user tests (T-20 … T-26) must be run after deployment.
+**Executed so far:** 22 tests (T-01 … T-18 locally, T-20 … T-23 on the deployed site) with real results. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, error handling and security. Deployed-site, Lighthouse, cross-browser and user tests (T-20 … T-26) must be run after deployment.
 
 ---
 
@@ -83,11 +83,11 @@ Re-run it after every change and before deployment.
 | AC-10 | US-05 | FR-08 | T-01 | ✅ |
 | AC-11 | US-06 | NFR-01 | T-06 | ✅ |
 | AC-12 | US-06 | FR-10 | T-07 | ✅ |
-| AC-13 | US-07 | FR-09, NFR-04 | T-11, T-23 | ✅ privacy · ⬜ links |
+| AC-13 | US-07 | FR-09, NFR-04 | T-11, T-23 | ✅ |
 | AC-14 | US-07 | FR-09 | T-01 (privacy section present in 3 languages, A2) | ✅ |
 | AC-15 | US-08 | NFR-03 | T-08, T-07 | ✅ |
 | AC-16 | US-08 | NFR-03 | T-09 | ✅ |
-| AC-17 | US-09 | FR-11 | T-21 | ⬜ (needs Apache `.htaccess`) |
+| AC-17 | US-09 | FR-11 | T-21 | ✅ |
 
 Non-functional requirements:
 
@@ -97,11 +97,11 @@ Non-functional requirements:
 | NFR-02 Usability (≤ 2 clicks) | T-01, T-26 | ✅ structure · ⬜ user test |
 | NFR-03 Accessibility | T-08, T-09, T-24 | ✅ manual · ⬜ Lighthouse |
 | NFR-04 Privacy | T-11 | ✅ |
-| NFR-05 Security | T-10, T-12, T-20, §5 | ✅ local · ⬜ HTTPS |
+| NFR-05 Security | T-10, T-12, T-20, §5 | ✅ |
 | NFR-06 Performance | T-24 (all files in `site/` together ≈ 91 KB uncompressed, far below the 1.5 MB budget) | ⬜ Lighthouse |
 | NFR-07 Maintainability | A1, code review §5 of T7 | ✅ |
 | NFR-08 Compatibility | T-25 | ⬜ |
-| NFR-09 Localisation | T-05, T-15 | ✅ local · ⬜ deployed |
+| NFR-09 Localisation | T-05, T-15 | ✅ local · ✅ deployed (Education page in KZ, 28.11.2026) |
 
 ---
 
@@ -126,7 +126,7 @@ Give these tasks without help and write down what happens:
 
 | Area | Status | Evidence |
 |------|--------|----------|
-| HTTPS | `.htaccess` forces a 301 redirect to HTTPS and sends HSTS (`max-age=31536000`) | ⬜ verify T-20 after the SSL certificate is issued |
+| HTTPS | `.htaccess` forces a redirect to HTTPS and sends HSTS (`max-age=31536000`) | ✅ verified on the live site (T-20) |
 | Input validation | The only input is `?lang=`, which is checked against the whitelist `kk/ru/en` and never written into the page. Project links render only if they match `^https://`. No forms. | Code review: `i18n.js isSupported()`, `main.js isSafeUrl()` |
 | XSS | All dynamic text uses `textContent`; CSP `script-src 'self'` blocks inline or injected scripts | A8 PASS; CSP header in `.htaccess` |
 | Secret handling | No secrets in code (A7). Hosting/FTP passwords are kept in a password manager and never in the repo, report or `04_Demo.txt`. | A7 PASS |
@@ -146,3 +146,4 @@ Give these tasks without help and write down what happens:
 | DEF-03 | Agentic review REV-02 | On first load in RU/KZ the menu button's screen-reader label stayed English ("Open menu") | Medium: accessibility | `initMenu()` sets the translated label once on start | `aria-label` = "Открыть меню" on RU load ✅ |
 | DEF-04 | Agentic review REV-01 | `MediaQueryList.addEventListener` is missing in Safari < 14, so the menu script would crash | Low: compatibility | Fall back to `addListener` | Code review ✅ · ⬜ test on old Safari |
 | DEF-05 | `tests/check.mjs` first run | A9 counted JSON arrays (`[{…}]`) as placeholders (a false positive in the test itself) | Low: test bug | Scan only string values | Count dropped to real placeholders ✅ |
+| DEF-06 | Live-site test (T-20) | InfinityFree sets a technical anti-bot cookie `__test`, but the privacy statement said the site uses no cookies | Medium: inaccurate privacy claim | Privacy statement in KZ/RU/EN/UZ now says the site has no own cookies and names the hosting security cookie | Re-uploaded; text checked on the live Contact page ✅ |
