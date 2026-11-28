@@ -69,10 +69,10 @@ window.I18N.en = {
         text: 'Information Systems · 3rd-year student.'
       },
       {
-        period: '[20XX] – 2024',
-        title: '[Name of your previous high school]',
-        place: '[City]',
-        text: '[One sentence about your school, for example its profile: physics and mathematics.]'
+        period: 'Graduated in 2024',
+        title: 'School No. 39',
+        place: 'Taraz, Kazakhstan',
+        text: 'Finished school in 2024 and entered KBTU the same year.'
       }
     ]
   },
@@ -97,21 +97,22 @@ window.I18N.en = {
         id: 'hobbies',
         title: 'Hobbies',
         items: [
-          { title: 'Volleyball', year: '', text: 'I play volleyball in my free time.' }
+          { title: 'Web development', year: '', text: 'Building websites and experimenting with AI chatbots.' }
         ]
       },
       {
         id: 'achievements',
         title: 'Achievements',
         items: [
-          { title: '[Achievement, e.g. olympiad or competition]', year: '[Year]', text: '[What you did and the result. Only real, verifiable facts.]' }
+          { title: 'Admission to KBTU', year: '2024', text: 'Admitted to the Information Systems programme at Kazakh-British Technical University.' },
+          { title: 'Websites for restaurants', year: '', text: 'Built several working websites for restaurants.' }
         ]
       },
       {
         id: 'extracurricular',
         title: 'Extracurricular activities',
         items: [
-          { title: '[Club, volunteering or sport]', year: '[Year]', text: '[Your role and what you did.]' }
+          { title: 'Volleyball', year: '', text: 'Playing volleyball outside of classes.' }
         ]
       }
     ]
