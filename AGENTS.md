@@ -35,6 +35,7 @@ You are working on a **static, trilingual (kk / ru / en) personal portfolio webs
 8. Do **not** invent facts about the student. Leave `[placeholders]` for anything you do not know.
 9. Do not add personal data that is classified as private or omitted in `docs/T2_Content_Privacy_and_Ethics.md` (phone, address, IIN, student ID, grades, documents).
 10. No inline `<script>` or `style=""` attributes: the Content-Security-Policy in `.htaccess` only allows files from the site itself.
+11. On every release raise the `?v=` number on all CSS/JS links in the 8 pages (e.g. `?v=1.1` → `?v=1.2`), otherwise returning visitors keep the cached old files for 7 days.
 
 ## Acceptance criteria
 

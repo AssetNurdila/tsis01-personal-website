@@ -78,7 +78,7 @@ Re-run it after every change and before deployment.
 | AC-05 | US-02 | FR-02, NFR-03 | T-04, A3 | ✅ |
 | AC-06 | US-03 | FR-04, NFR-04 | T-01, T-11, T-18 | ✅ |
 | AC-07 | US-04 | FR-05 | T-05, T-18 | ✅ |
-| AC-08 | US-04 | FR-07 | T-10, T-23 | ⬜ (no project links yet) |
+| AC-08 | US-04 | FR-07 | T-10, T-23 | ✅ (live: "Source code" opens the GitHub repo in a new tab, 29.11.2026) |
 | AC-09 | US-05 | FR-06 | T-01 (three titled groups render) | ✅ |
 | AC-10 | US-05 | FR-08 | T-01 | ✅ |
 | AC-11 | US-06 | NFR-01 | T-06 | ✅ |
@@ -147,3 +147,4 @@ Give these tasks without help and write down what happens:
 | DEF-04 | Agentic review REV-01 | `MediaQueryList.addEventListener` is missing in Safari < 14, so the menu script would crash | Low: compatibility | Fall back to `addListener` | Code review ✅ · ⬜ test on old Safari |
 | DEF-05 | `tests/check.mjs` first run | A9 counted JSON arrays (`[{…}]`) as placeholders (a false positive in the test itself) | Low: test bug | Scan only string values | Count dropped to real placeholders ✅ |
 | DEF-06 | Live-site test (T-20) | InfinityFree sets a technical anti-bot cookie `__test`, but the privacy statement said the site uses no cookies | Medium: inaccurate privacy claim | Privacy statement in KZ/RU/EN/UZ now says the site has no own cookies and names the hosting security cookie | Re-uploaded; text checked on the live Contact page ✅ |
+| DEF-07 | Re-upload on the live site | Scripts and styles were cached for 7 days without a version in their URLs, so a returning visitor kept seeing the old privacy text | Low: stale content | All asset links now end in `?v=1.1`; the version is raised on every release | Live pages load `?v=1.1` files; new project link visible immediately ✅ |

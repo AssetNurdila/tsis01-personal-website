@@ -91,7 +91,7 @@ const stats = [
   ['21', 'requirements: 12 functional, 9 non-functional'],
   ['17', 'acceptance criteria in Given / When / Then'],
   ['22', 'tests executed, 4 of them on the live site'],
-  ['6', 'defects found by testing and fixed']
+  ['7', 'defects found by testing and fixed']
 ];
 stats.forEach(([n, label], i) => {
   const x = 0.5 + (i % 3) * 3.15, y = 1.35 + Math.floor(i / 3) * 1.9;
@@ -99,7 +99,7 @@ stats.forEach(([n, label], i) => {
   s.addText(n, S({ objectName: 'Stat number ' + (i + 1), x: x + 0.25, y: y + 0.2, w: 2.35, h: 0.75, fontSize: 44, bold: true, color: C.accent1 }));
   s.addText(label, S({ objectName: 'Stat label ' + (i + 1), x: x + 0.25, y: y + 1.0, w: 2.35, h: 0.5, fontSize: 13, color: C.text1 }));
 });
-s.addNotes('In numbers: eight pages, four languages, twenty-one requirements with seventeen acceptance criteria, twenty-two executed tests, and six real defects that testing found and I fixed.');
+s.addNotes('In numbers: eight pages, four languages, twenty-one requirements with seventeen acceptance criteria, twenty-two executed tests, and seven real defects that testing found and I fixed.');
 
 // ---------- 3. Development history ----------
 s = newSlide({ masterName: 'CONTENT', sectionTitle: 'Project' });
@@ -109,7 +109,7 @@ const steps = [
   ['Privacy & ethics', 'T2 · content inventory, public / private / omitted data'],
   ['Design & UML', 'T3 · sitemap, wireframes, use-case, sequence, component'],
   ['AI generation', 'T4 · Claude Code generated the site from the documents'],
-  ['Testing & review', 'T6–T7 · 22 tests, agentic review, 6 defects fixed'],
+  ['Testing & review', 'T6–T7 · 22 tests, agentic review, 7 defects fixed'],
   ['Launch', 'T8 · live at assetnurdilla.site.je over HTTPS']
 ];
 s.addShape(pres.shapes.LINE, { objectName: 'Timeline line', x: 1.25, y: 1.95, w: 7.5, h: 0, line: { color: C.accent6, width: 2 } });
@@ -198,8 +198,8 @@ s.addText('9 / 9', S({ objectName: 'Checks number', x: 5.85, y: 1.4, w: 3.4, h: 
 s.addText('automated checks pass: key parity in 4 languages, links, alt text, privacy scan, no innerHTML, no placeholders',
   S({ objectName: 'Checks text', x: 5.85, y: 2.15, w: 3.4, h: 0.7, fontSize: 12, color: C.text1 }));
 card(s, 'Trace card', 5.6, 3.1, 3.9, 1.85);
-s.addText('16 / 17', S({ objectName: 'Trace number', x: 5.85, y: 3.25, w: 3.4, h: 0.75, fontSize: 40, bold: true, color: C.accent1 }));
-s.addText('acceptance criteria pass, including on the live site; AC-08 waits for public project links',
+s.addText('17 / 17', S({ objectName: 'Trace number', x: 5.85, y: 3.25, w: 3.4, h: 0.75, fontSize: 40, bold: true, color: C.accent1 }));
+s.addText('acceptance criteria pass, including the checks on the live site',
   S({ objectName: 'Trace text', x: 5.85, y: 4.0, w: 3.4, h: 0.85, fontSize: 12, color: C.text1 }));
 s.addNotes('Twenty-two tests were executed with real results, four of them on the live site: navigation, language switching and persistence, responsive layout at 360 pixels, the mobile menu, keyboard focus, alt text, links, a privacy scan, safe rendering and error handling. The remaining three are a Lighthouse audit, other browsers and a user test. The traceability table maps every acceptance criterion to a test.');
 
@@ -255,11 +255,11 @@ const col = (x, head, items, color, name) => {
 col(0.6, 'Done', [
   'Requirements, privacy review, design and UML before any code',
   'A static site in KZ, RU, EN and UZ, traced to 17 acceptance criteria',
-  '22 tests executed (4 on the live site), 6 defects fixed',
+  '22 tests executed (4 on the live site), 7 defects fixed',
   'Report T1–T8 with diagrams, test evidence and reflection'
 ], C.accent5, 'Done');
 col(5.3, 'Next', [
-  'Add public links to my projects (AC-08)',
+  'Add links to my other projects',
   'Lighthouse audit and a user test with another person',
   'Native speakers proofread the Kazakh and Uzbek text',
   'Separate pages per language for search engines'

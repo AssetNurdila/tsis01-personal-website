@@ -50,7 +50,7 @@
 - Sending mail from PHP is restricted (one reason why there is no contact form, EX-04).
 - The account may be suspended after long inactivity. Log in occasionally and keep the Git copy as the backup.
 - No server-side language negotiation is used; translation happens in the browser (DD-01).
-- Scripts and styles are cached for 7 days and their URLs carry no version number, so after an update a returning visitor may see old text until the cache expires. Found during the re-upload on 29.11.2026; next release adds `?v=` versioning.
+- Resolved in v1.1: scripts and styles are cached for 7 days, so their URLs now carry a version (`?v=1.1`) that is raised on every release (DEF-07).
 
 ---
 

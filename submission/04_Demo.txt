@@ -23,7 +23,5 @@ Known limitations:
 - InfinityFree sets a technical anti-bot cookie (__test) and briefly shows a JavaScript
   check on the first visit; command-line clients (curl) without a browser are blocked.
   The privacy statement mentions this cookie.
-- Scripts and styles are cached for 7 days without version numbers in their URLs, so
-  a returning visitor may see an older text until the cache expires (next improvement:
-  add ?v=<version> to asset links).
+- Asset URLs carry ?v=1.1; raise it on every release so browsers fetch new files.
 - [Add any test from T6 that is still PENDING or FAILED, e.g. not tested on Safari < 14.]
