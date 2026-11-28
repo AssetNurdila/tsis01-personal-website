@@ -1,0 +1,33 @@
+%% Sequence diagram: page load and language switching
+sequenceDiagram
+    autonumber
+    actor V as Visitor
+    participant B as Browser
+    participant H as InfinityFree server (HTTPS)
+    participant I as i18n.js
+    participant D as Dictionaries (en.js / ru.js / kk.js)
+    participant M as main.js
+    participant S as localStorage
+
+    V->>B: Open https://<subdomain>/education.html
+    B->>H: GET education.html, style.css, *.js
+    H-->>B: 200 OK (UTF-8)
+    B->>D: Execute dictionaries (window.I18N.en/ru/kk)
+    B->>I: Execute i18n.js in <head>
+    I->>S: read "site-lang"
+    S-->>I: "ru" (or null)
+    I->>B: set <html lang="ru">, hide body until applied
+    B->>I: DOMContentLoaded
+    I->>D: look up keys for "ru"
+    I->>B: replace [data-i18n] text, title, meta, aria/alt
+    I-->>M: dispatch "i18n:change" {lang: "ru"}
+    M->>B: render collections (timeline, cards, projects)
+    I->>B: show body
+
+    V->>B: Click "ҚАЗ"
+    B->>I: setLang("kk")
+    I->>S: save "site-lang" = "kk"
+    I->>B: set <html lang="kk">, re-apply all keys
+    I-->>M: dispatch "i18n:change" {lang: "kk"}
+    M->>B: re-render collections in Kazakh
+    Note over V,B: Visitor stays on the same page (AC-03)

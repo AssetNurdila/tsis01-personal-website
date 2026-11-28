@@ -1,0 +1,45 @@
+%% Component diagram of the static website
+flowchart TB
+    subgraph Hosting["InfinityFree hosting · htdocs/"]
+        HT[".htaccess<br/>HTTPS redirect · 404 · UTF-8 · no listing"]
+
+        subgraph Pages["HTML pages (structure only)"]
+            P1[index.html]
+            P2[education.html]
+            P3[subjects.html]
+            P4[activities.html]
+            P5[projects.html]
+            P6[plans.html]
+            P7[contact.html]
+            P8[404.html]
+        end
+
+        subgraph Presentation["Presentation"]
+            CSS["assets/css/style.css<br/>design tokens · layout · dark mode · reduced motion"]
+            IMG["assets/img/*<br/>avatar.svg · favicon.svg"]
+        end
+
+        subgraph Content["Content (one file per language)"]
+            EN["lang/en.js"]
+            RU["lang/ru.js"]
+            KK["lang/kk.js"]
+        end
+
+        subgraph Behaviour["Behaviour"]
+            I18N["i18n.js<br/>detect · persist · apply · t()"]
+            MAIN["main.js<br/>menu · active nav · collections · reveal · e-mail"]
+        end
+    end
+
+    LS[("Browser localStorage<br/>site-lang")]
+
+    Pages --> CSS
+    Pages --> IMG
+    Pages --> I18N
+    Pages --> MAIN
+    I18N --> EN
+    I18N --> RU
+    I18N --> KK
+    I18N <--> LS
+    MAIN -- "listens to i18n:change, calls t()" --> I18N
+    HT -. serves .-> Pages

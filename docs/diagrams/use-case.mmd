@@ -1,0 +1,33 @@
+%% Use-case view of the personal website (Mermaid flowchart used as a use-case diagram)
+%% Render at https://mermaid.live or in GitHub Markdown
+flowchart LR
+    visitor(["👤 Visitor<br/>(recruiter, teacher, classmate)"])
+    owner(["👤 Site owner<br/>(student)"])
+
+    subgraph site["Personal website (static, InfinityFree, HTTPS)"]
+        UC1(("UC-01 Read introduction"))
+        UC2(("UC-02 Switch language<br/>KZ / RU / EN"))
+        UC3(("UC-03 View education"))
+        UC4(("UC-04 Browse subjects"))
+        UC5(("UC-05 Browse activities"))
+        UC6(("UC-06 Open a project link"))
+        UC7(("UC-07 Read future plans"))
+        UC8(("UC-08 Contact via<br/>professional link"))
+        UC9(("UC-09 Read privacy statement"))
+        UC10(("UC-10 Recover from 404"))
+        UC11(("UC-11 Edit content<br/>in language files"))
+        UC12(("UC-12 Deploy release<br/>via File Manager / FTP"))
+    end
+
+    visitor --- UC1
+    visitor --- UC2
+    visitor --- UC3
+    visitor --- UC4
+    visitor --- UC5
+    visitor --- UC6
+    visitor --- UC7
+    visitor --- UC8
+    visitor --- UC10
+    UC8 -. includes .-> UC9
+    owner --- UC11
+    owner --- UC12
