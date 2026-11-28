@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Placeholder avatar, own work. Replace with your own photo (strip EXIF first) or keep this. -->
+  <defs>
+    <clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="200" height="200" fill="#d9ecec"/>
+    <circle cx="160" cy="40" r="46" fill="#c8902e" opacity="0.35"/>
+    <path d="M30 200c6-44 36-66 70-66s64 22 70 66z" fill="#0b6b74"/>
+    <circle cx="100" cy="86" r="36" fill="#1c1b19"/>
+    <path d="M100 150l-14-16h28z" fill="#f6f3ec"/>
+  </g>
+</svg>

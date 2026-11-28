@@ -1,0 +1,44 @@
+# --- Personal website: Apache configuration for InfinityFree -------------------
+# Upload this file together with the site into htdocs/.
+# IMPORTANT: issue the free SSL certificate in the InfinityFree dashboard
+# (SSL Certificates) BEFORE uploading, otherwise the HTTPS redirect will fail.
+
+# 1. Force HTTPS (NFR-05). InfinityFree sits behind a proxy, so check both headers.
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2. Custom error page (FR-11)
+ErrorDocument 404 /404.html
+
+# 3. UTF-8 for Kazakh and Russian text (NFR-09)
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js
+
+# 4. No directory listing
+Options -Indexes
+
+# 5. Basic security headers (ignored safely if mod_headers is unavailable)
+<IfModule mod_headers.c>
+  # REV-04 (corrected): HSTS without includeSubDomains/preload — the parent domain is shared.
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'"
+</IfModule>
+
+# 6. Do not serve hidden or backup files
+<FilesMatch "(^\.|\.(bak|md|log|sh)$)">
+  Require all denied
+</FilesMatch>
+
+# 7. Cache static assets for a week (NFR-06)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>
