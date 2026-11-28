@@ -3,6 +3,7 @@
 A personal portfolio website in **Kazakh, Russian and English** (required) plus **Uzbek** (additional), built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
 
 - **Live site:** `https://assetnurdilla.site.je`
+- **Repository:** <https://github.com/AssetNurdila/tsis01-personal-website> (release tag `v1.0`)
 - **Author:** Asset Nurdilla · Information Systems, KBTU
 - **Stack:** HTML5, CSS3, vanilla JavaScript — no frameworks, no build step, no database
 

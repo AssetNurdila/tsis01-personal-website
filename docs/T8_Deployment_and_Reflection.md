@@ -15,7 +15,7 @@
 | 4 | **Manage → File Manager → `htdocs/`** → delete the default file(s) | ☐ |
 | 5 | Upload **the contents** of `site/` (not the folder itself): `index.html` … `404.html`, `.htaccess`, `assets/`. Easiest: zip the contents, then use *Upload & Unzip*. Make sure hidden `.htaccess` is included. | ☐ |
 | 6 | Open `https://<subdomain>` and run tests T-15, T-20 … T-26 from T6 | ☐ |
-| 7 | Tag the release in Git: `git tag -a v1.0 -m "TSIS #01 release"` → `git push --tags` | ☐ |
+| 7 | Tag the release in Git and push: `git tag -a v1.0` → `git push --follow-tags` | ☑ |
 | 8 | Fill in §2 and `submission/04_Demo.txt` | ☐ |
 
 **FTP alternative:** FileZilla with the host, user and port from *FTP Details*. Type the FTP password from the dashboard straight into FileZilla, and never save it in the repository or report.
@@ -30,7 +30,7 @@
 | Launch date | 28.11.2026 |
 | Release tag | `v1.0` |
 | Final commit ID | `6bbd6d4` (tag `v1.0`) |
-| Repository | `https://github.com/AssetNurdila/[repo]` |
+| Repository | `https://github.com/AssetNurdila/tsis01-personal-website` |
 
 **Screenshots to attach** (from the *deployed* site, not localhost):
 

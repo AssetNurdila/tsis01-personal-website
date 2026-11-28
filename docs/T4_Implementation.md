@@ -69,7 +69,7 @@ Two defects were found when it was tested in the browser (DEF-01, DEF-02 in T6).
 
 ## 3. Repository
 
-- **Hosting:** GitHub, private repository until submission: `https://github.com/AssetNurdila/[repo]` *(fill in)*
+- **Hosting:** GitHub, public repository: `https://github.com/AssetNurdila/tsis01-personal-website` (release tag `v1.0`)
 - **Required files:** `README.md` (overview, commands, deployment), `AGENTS.md` (scope, commands, conventions, acceptance criteria), `LICENSES.md`
 - **Commit style:** Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`). One logical change per commit.
 

@@ -117,7 +117,7 @@ const html = `<!doctype html>
     <dt>Languages of the site</dt><dd>Kazakh, Russian, English (required) + Uzbek</dd>
     <dt>AI tool</dt><dd>Claude Code (desktop app), Claude Opus 5.5</dd>
     <dt>Public URL</dt><dd>https://assetnurdilla.site.je</dd>
-    <dt>Repository</dt><dd>https://github.com/AssetNurdila/[repo]</dd>
+    <dt>Repository</dt><dd>https://github.com/AssetNurdila/tsis01-personal-website</dd>
     <dt>Report generated</dt><dd>${today}</dd>
   </dl>
 </section>

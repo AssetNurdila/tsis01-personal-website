@@ -6,7 +6,7 @@ Language direct links: https://assetnurdilla.site.je/?lang=kk
                        https://assetnurdilla.site.je/?lang=ru
                        https://assetnurdilla.site.je/?lang=en
                        https://assetnurdilla.site.je/?lang=uz
-Repository:           https://github.com/AssetNurdila/[repo]
+Repository:           https://github.com/AssetNurdila/tsis01-personal-website
 Final commit ID:      6bbd6d4 (tag v1.0)
 Release tag:          v1.0
 Launch date:          28.11.2026
