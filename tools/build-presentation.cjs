@@ -90,7 +90,7 @@ const stats = [
   ['4', 'languages: KZ · RU · EN · UZ'],
   ['21', 'requirements: 12 functional, 9 non-functional'],
   ['17', 'acceptance criteria in Given / When / Then'],
-  ['24', 'tests executed, 6 of them on the live site'],
+  ['25', 'tests executed, 7 of them on the live site'],
   ['7', 'defects found by testing and fixed']
 ];
 stats.forEach(([n, label], i) => {
@@ -109,7 +109,7 @@ const steps = [
   ['Privacy & ethics', 'T2 · content inventory, public / private / omitted data'],
   ['Design & UML', 'T3 · sitemap, wireframes, use-case, sequence, component'],
   ['AI generation', 'T4 · Claude Code generated the site from the documents'],
-  ['Testing & review', 'T6–T7 · 24 tests, Lighthouse, agentic review, 7 defects fixed'],
+  ['Testing & review', 'T6–T7 · 25 tests, Lighthouse, user test, agentic review, 7 defects fixed'],
   ['Launch', 'T8 · live at assetnurdilla.site.je over HTTPS']
 ];
 s.addShape(pres.shapes.LINE, { objectName: 'Timeline line', x: 1.25, y: 1.95, w: 7.5, h: 0, line: { color: C.accent6, width: 2 } });
@@ -185,13 +185,13 @@ s.addNotes('Here is the site on desktop in English and on a phone in Russian and
 addSection({ title: 'Quality' });
 s = newSlide({ masterName: 'CONTENT', sectionTitle: 'Quality' });
 s.addText('Testing: what was verified', { placeholder: 'title' });
-s.addChart(pres.charts.BAR, [{ name: 'Tests', labels: ['Passed', 'Partial', 'Pending'], values: [23, 1, 1] }], {
+s.addChart(pres.charts.BAR, [{ name: 'Tests', labels: ['Passed', 'Partial', 'Failed'], values: [24, 1, 0] }], {
   objectName: 'Test results chart', x: 0.5, y: 1.25, w: 4.8, h: 3.7, barDir: 'bar',
   chartColors: [HEX.accent1, HEX.accent2, HEX.accent3], invertedColors: [HEX.accent1, HEX.accent2, HEX.accent3],
   showTitle: true, title: 'Test cases by result', titleFontSize: 13, titleColor: HEX.dk1, titleFontFace: '+mn-lt',
   showValue: true, dataLabelPosition: 'outEnd', dataLabelFontSize: 12, dataLabelColor: HEX.dk1, dataLabelFontFace: '+mn-lt',
   catAxisLabelColor: HEX.accent3, catAxisLabelFontSize: 11, catAxisLabelFontFace: '+mn-lt',
-  valAxisHidden: true, valGridLine: { style: 'none' }, catGridLine: { style: 'none' }, showLegend: false, valAxisMaxVal: 23
+  valAxisHidden: true, valGridLine: { style: 'none' }, catGridLine: { style: 'none' }, showLegend: false, valAxisMaxVal: 24
 });
 card(s, 'Checks card', 5.6, 1.25, 3.9, 1.65);
 s.addText('9 / 9', S({ objectName: 'Checks number', x: 5.85, y: 1.4, w: 3.4, h: 0.75, fontSize: 40, bold: true, color: C.accent1 }));
@@ -201,7 +201,7 @@ card(s, 'Trace card', 5.6, 3.1, 3.9, 1.85);
 s.addText('17 / 17', S({ objectName: 'Trace number', x: 5.85, y: 3.25, w: 3.4, h: 0.75, fontSize: 40, bold: true, color: C.accent1 }));
 s.addText('acceptance criteria pass, including the checks on the live site',
   S({ objectName: 'Trace text', x: 5.85, y: 4.0, w: 3.4, h: 0.85, fontSize: 12, color: C.text1 }));
-s.addNotes('Twenty-four tests were executed with real results, six of them on the live site: navigation, language switching and persistence, responsive layout at 360 pixels, the mobile menu, keyboard focus, alt text, links, a privacy scan, safe rendering, error handling, and Lighthouse. Lighthouse gave the home page 100 for accessibility, best practices and SEO, and it loads in 0.7 seconds on a throttled phone connection. Cross-browser is partial: Chrome and the Safari engine pass, Firefox and real phones are still to do. The user test with another person is still pending. The traceability table maps every acceptance criterion to a test.');
+s.addNotes('Twenty-five tests were executed with real results, seven of them on the live site: navigation, language switching and persistence, responsive layout at 360 pixels, the mobile menu, keyboard focus, alt text, links, a privacy scan, safe rendering, error handling, and Lighthouse. Lighthouse gave the home page 100 for accessibility, best practices and SEO, and it loads in 0.7 seconds on a throttled phone connection. In the user test, a friend did all six tasks on an iPhone 15 Pro Max without help, in one or two taps each. Cross-browser is partial: Chrome, the Safari engine and a real iPhone pass; Firefox and Android are still to do. The traceability table maps every acceptance criterion to a test.');
 
 // ---------- 8. Challenges ----------
 s = newSlide({ masterName: 'CONTENT', sectionTitle: 'Quality' });
@@ -255,16 +255,16 @@ const col = (x, head, items, color, name) => {
 col(0.6, 'Done', [
   'Requirements, privacy review, design and UML before any code',
   'A static site in KZ, RU, EN and UZ; native speakers approved KZ and UZ',
-  '24 tests (6 on the live site), Lighthouse 100, 7 defects fixed',
+  '25 tests incl. a user test (6/6 tasks), Lighthouse 100, 7 defects fixed',
   'Report T1–T8 with diagrams, test evidence and reflection'
 ], C.accent5, 'Done');
 col(5.3, 'Next', [
   'Add links to my other projects',
-  'Fix 2 small Lighthouse findings; user test with another person',
+  'Fix 2 small Lighthouse findings (DEF-08, DEF-09)',
   'Firefox and real phones; native-speaker check of new text',
   'Separate pages per language for search engines'
 ], C.accent2, 'Next');
-s.addNotes('To summarise: the engineering process came first, the AI wrote code from it, and testing and review made it reliable. The site is live at assetnurdilla dot site dot je. Next I add project links, fix two small Lighthouse findings, run a user test, test in Firefox and on real phones, and later generate separate pages per language for search engines. Thank you.');
+s.addNotes('To summarise: the engineering process came first, the AI wrote code from it, and testing and review made it reliable. The site is live at assetnurdilla dot site dot je. Next I add project links, fix two small Lighthouse findings, test in Firefox and on real phones, and later generate separate pages per language for search engines. Thank you.');
 
 (async () => {
   const out = process.env.OUT || path.join(ROOT, 'submission', '05_presentation.pptx');

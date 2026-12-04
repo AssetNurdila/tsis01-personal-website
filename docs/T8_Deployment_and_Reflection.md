@@ -14,7 +14,7 @@
 | 3 | **SSL Certificates** → request the free certificate for the subdomain → wait until the status is *Active*. Do this **before** uploading `.htaccess`, otherwise the HTTPS redirect will fail. | ☑ |
 | 4 | **Manage → File Manager → `htdocs/`** → delete the default file(s) | ☑ |
 | 5 | Upload **the contents** of `site/` (not the folder itself): `index.html` … `404.html`, `.htaccess`, `assets/`. Easiest: zip the contents, then use *Upload & Unzip*. Make sure hidden `.htaccess` is included. | ☑ |
-| 6 | Open `https://<subdomain>` and run tests T-15, T-20 … T-26 from T6 | ☑ (T-26 still open) |
+| 6 | Open `https://<subdomain>` and run tests T-15, T-20 … T-26 from T6 | ☑ |
 | 7 | Tag the release in Git and push: `git tag -a v1.0` → `git push --follow-tags` | ☑ |
 | 8 | Fill in §2 and `submission/04_Demo.txt` | ☑ |
 
@@ -66,11 +66,11 @@ The first generated version already worked in three languages, but it was not fi
 
 **What I verified**
 
-I did not trust the generated code just because it looked correct. An automated script checks that all three dictionaries have the same keys, that every link and image exists, that every image has translated alternative text, and that no phone number, ID number or secret is published. I tested language switching, persistence, the mobile menu, keyboard navigation, error handling and both colour themes in the browser. On the deployed site I checked the HTTPS redirect, the security headers, the custom 404 page and every file's status. Lighthouse gave the Home page 100 for accessibility, best practices and SEO, and the page became visible in 0.7 seconds even on a throttled phone connection. The same pages also worked in the Safari engine. Deployment itself found two problems that local tests had missed: the hosting sets its own cookie, so my privacy statement had to change, and browsers kept old files after a re-upload.
+I did not trust the generated code just because it looked correct. An automated script checks that all three dictionaries have the same keys, that every link and image exists, that every image has translated alternative text, and that no phone number, ID number or secret is published. I tested language switching, persistence, the mobile menu, keyboard navigation, error handling and both colour themes in the browser. On the deployed site I checked the HTTPS redirect, the security headers, the custom 404 page and every file's status. Lighthouse gave the Home page 100 for accessibility, best practices and SEO, and the page became visible in 0.7 seconds even on a throttled phone connection. The same pages also worked in the Safari engine. Deployment itself found two problems that local tests had missed: the hosting sets its own cookie, so my privacy statement had to change, and browsers kept old files after a re-upload. Finally, a friend tested the site on an iPhone without any help: all six tasks, such as switching to Kazakh, finding my school and opening a project link, took one or two taps, and there were no questions.
 
 **Remaining limitations**
 
-The translations are done in the browser, so search engines mainly see the English version, and lists such as subjects and projects need JavaScript. The free hosting has resource limits and can be slow. Lighthouse found two small accessibility issues, a skipped heading level and short language-button labels, which are planned for the next version. Firefox, real phones and a test with another person are still not done.
+The translations are done in the browser, so search engines mainly see the English version, and lists such as subjects and projects need JavaScript. The free hosting has resource limits and can be slow. Lighthouse found two small accessibility issues, a skipped heading level and short language-button labels, which are planned for the next version. Firefox and Android phones are still not tested.
 
 **Next improvement**
 

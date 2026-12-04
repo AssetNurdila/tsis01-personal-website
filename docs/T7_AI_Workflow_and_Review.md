@@ -82,7 +82,7 @@ Requirement met: **≥ 3 accepted** (REV-01, 02, 03), **≥ 1 corrected** (REV-0
 | Safari engine | WebKit on macOS, 4 pages in 4 languages, 360 px and 1280 px (T-25) | Same layout, no horizontal scroll |
 | AI review findings | Each finding re-tested after the change (§2) | 3 accepted, 1 corrected, 2 rejected |
 
-**Not verified yet:** a test with another person (T-26), and Firefox and real phones (the rest of T-25).
+**Also verified by people:** a user test on a real iPhone 15 Pro Max (T-26, 6/6 tasks in 1–2 clicks) and the native-speaker check of the Kazakh and Uzbek texts. **Not verified yet:** Firefox and Android (the rest of T-25).
 
 ### How context engineering changed the results
 

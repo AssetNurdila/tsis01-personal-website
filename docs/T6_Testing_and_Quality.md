@@ -39,10 +39,10 @@ Result legend: ✅ PASS · ❌ FAIL · ⚠️ WARN · ⬜ PENDING (must be run b
 | T-22 | Assets (deployed) | DevTools → Network on every page | No 404 responses for CSS/JS/SVG | All 17 files (8 pages, CSS, 2 scripts, 4 dictionaries, 2 SVG) return 200 with UTF-8; network log of real page loads shows only 200 | ✅ |
 | T-23 | Contact links (deployed) | Click e-mail and GitHub | Mail client opens with the correct address; profiles open in a new tab | `mailto:a_nurdilla@kbtu.kz` built correctly; GitHub link `https://github.com/AssetNurdila` opens in a new tab with `noopener noreferrer`. Opening the mail client itself: check manually | ✅ |
 | T-24 | Lighthouse | Chrome DevTools → Lighthouse (mobile) on Home and Projects | Accessibility ≥ 90, Performance ≥ 85 | 04.12.2026, live site, mobile. **Home:** Accessibility 100, Best Practices 100, SEO 100. **Projects:** Accessibility 98 (heading order → DEF-08), Best Practices 100, SEO 100. Performance measured with a Chrome performance trace (Slow 4G, 4× CPU slowdown): LCP 0.70 s, CLS 0.00 ("good" limits: 2.5 s and 0.1). Lighthouse also warned that InfinityFree's anti-bot redirect (`?i=1` → `?i=2`) happens before the page loads. | ✅ |
-| T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | 04.12.2026, live site. **Chromium** (Chrome + the app's browser): ✅. **WebKit, the Safari engine** (macOS WKWebView): Home KZ, Education RU, Projects UZ, Contact EN at 360 px and 1280 px. Results: correct `lang` and title, 1 `<h1>`, 7 nav links, translated menu label, no horizontal scroll ✅. **Firefox, a real iPhone and a real Android phone: not tested.** | ⚠️ partial |
-| T-26 | User test | Another person completes the tasks in §4 | All tasks done in ≤ 2 clicks without help | | ⬜ |
+| T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | 04.12.2026, live site. **Chromium** (Chrome + the app's browser): ✅. **WebKit, the Safari engine** (macOS WKWebView): Home KZ, Education RU, Projects UZ, Contact EN at 360 px and 1280 px. Results: correct `lang` and title, 1 `<h1>`, 7 nav links, translated menu label, no horizontal scroll ✅. **Real iPhone 15 Pro Max** (iOS Safari, during T-26): all 6 tasks worked ✅. **Firefox and a real Android phone: not tested.** | ⚠️ partial |
+| T-26 | User test | Another person completes the tasks in §4 | All tasks done in ≤ 2 clicks without help | 04.12.2026, live site, iPhone 15 Pro Max. The participant (Feruza) did all 6 tasks without help, in 1–2 clicks each, and had no questions (§4) | ✅ |
 
-**Executed so far:** 24 tests with real results: T-01 … T-18 locally, and T-20 … T-25 on the deployed site. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, performance, error handling, security and two browser engines. **Still open:** T-26 (a test with another person) and the Firefox and real-phone parts of T-25. A real person has to do these, so they are not marked as passed.
+**Executed so far:** 25 tests with real results: T-01 … T-18 locally, and T-20 … T-26 on the deployed site. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, performance, error handling, security, two browser engines, a real iPhone and a test with another person. **Still open:** the Firefox and Android parts of T-25.
 
 ---
 
@@ -94,33 +94,33 @@ Non-functional requirements:
 | NFR | Test(s) | Result |
 |-----|---------|--------|
 | NFR-01 Responsiveness | T-06, T-07 | ✅ |
-| NFR-02 Usability (≤ 2 clicks) | T-01, T-26 | ✅ structure · ⬜ user test (T-26) |
+| NFR-02 Usability (≤ 2 clicks) | T-01, T-26 | ✅ structure · ✅ user test: 6/6 tasks in 1–2 clicks (T-26) |
 | NFR-03 Accessibility | T-08, T-09, T-24 | ✅ manual · ✅ Lighthouse 100 / 98 |
 | NFR-04 Privacy | T-11 | ✅ |
 | NFR-05 Security | T-10, T-12, T-20, §5 | ✅ |
 | NFR-06 Performance | T-24 (all files in `site/` together ≈ 91 KB uncompressed, far below the 1.5 MB budget) | ✅ LCP 0.70 s, CLS 0 |
 | NFR-07 Maintainability | A1, code review §5 of T7 | ✅ |
-| NFR-08 Compatibility | T-25 | ✅ Chromium, WebKit · ⬜ Firefox, real phones |
+| NFR-08 Compatibility | T-25 | ✅ Chromium, WebKit, real iPhone · ⬜ Firefox, Android |
 | NFR-09 Localisation | T-05, T-15 | ✅ local · ✅ deployed (Education page in KZ, 28.11.2026) |
 
 ---
 
 ## 4. Manual User Testing (with another person)
 
-**Status: not run yet (04.12.2026).** This test needs a real person. Its results are never filled in without one.
-
-**Participant:** first name only, with permission · **Date:** — · **Device:** —
+**Participant:** Feruza (first name only) · **Date:** 04.12.2026 · **Device:** iPhone 15 Pro Max, live site https://assetnurdilla.site.je
 
 Give these tasks without help and write down what happens:
 
 | # | Task | Clicks | Success? | Comments / problems seen |
 |---|------|--------|----------|--------------------------|
-| 1 | Switch the site to Kazakh | | | |
-| 2 | Find which school I attended | | | |
-| 3 | Find one of my projects and open its link | | | |
-| 4 | Find out how to contact me | | | |
-| 5 | Find what data the site collects about you | | | |
-| 6 | On a phone: open the menu and go to Plans | | | |
+| 1 | Switch the site to Kazakh | 1–2 | ✅ | No questions |
+| 2 | Find which school I attended | 1–2 | ✅ | No questions |
+| 3 | Find one of my projects and open its link | 1–2 | ✅ | No questions |
+| 4 | Find out how to contact me | 1–2 | ✅ | No questions |
+| 5 | Find what data the site collects about you | 1–2 | ✅ | No questions |
+| 6 | On a phone: open the menu and go to Plans | 1–2 | ✅ | No questions |
+
+**Result:** 6/6 tasks done without help, each in 1–2 clicks. This meets NFR-02 (≤ 2 clicks). The participant reported nothing to change.
 
 ---
 
