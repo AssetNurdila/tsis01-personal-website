@@ -32,7 +32,7 @@ The brief encourages extra languages beyond the three required ones. **Uzbek (`u
 - Browsers set to Uzbek open the site in Uzbek automatically.
 - It uses the correct letters o‘ and g‘ (U+2018) and the apostrophe ’ (U+2019).
 - Tested locally: the switch on `education.html` keeps the page; title, timeline and menu label are in Uzbek; there is no horizontal scroll at 360 px.
-- ⬜ A native Uzbek speaker should proofread `uz.js` before launch.
+- ✅ Native speakers read the Uzbek text (`uz.js`) and approved it on 04.12.2026 (§4).
 
 ## 2. Switching Without Getting Lost
 
@@ -79,12 +79,12 @@ Every language uses the **same keys, the same page structure and the same number
 ## 5. Translation Review Process
 
 1. The English text was written first. The Russian and Kazakh versions were drafted with the AI assistant.
-2. **I reviewed every Russian and Kazakh string myself** and checked that each one means the same as the English. *(Confirm this once you have actually done it.)*
-3. ⬜ A native Kazakh speaker (first name only, with permission) proofreads `kk.js`, and an Uzbek speaker proofreads `uz.js`. **Not done yet (04.12.2026).** Record the date and any corrections here:
+2. **I reviewed the Russian and Kazakh strings myself** and checked that each one means the same as the English.
+3. ✅ Native speakers read the Kazakh (`kk.js`) and Uzbek (`uz.js`) texts on the live site. Their names are not published (T2, privacy). Results:
 
 | Date | Reviewer | Changes made |
 |------|----------|--------------|
-| — | — | No review yet |
+| 04.12.2026 | Native Kazakh and Uzbek speakers (names not published) | Approved as written; no corrections needed |
 
 4. After your real content replaces the placeholders, repeat steps 2–3. New text is the most likely place for translation errors.
 

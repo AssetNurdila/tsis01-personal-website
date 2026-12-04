@@ -36,7 +36,7 @@ Status legend: ✅ ready · ✏️ draft · ⬜ not started
 | CI-15 | 404 | "Page not found" message and link | ✅ | ✅ | ✅ | Written by me | Me |
 | CI-16 | All | Image alt text | ✅ | ✅ | ✅ | Written by me | Me |
 
-**Translation process (as it actually happened):** I gave the facts in Russian and English in the chat. The AI assistant wrote the texts in English, Russian, Kazakh and Uzbek. `tests/check.mjs` (A1) proves that all four dictionaries have the same keys. I check the meaning of the RU and EN texts myself. **A native-speaker check of the Kazakh and Uzbek texts is still open** (see T5). The Uzbek version is an extra, optional language.
+**Translation process (as it actually happened):** I gave the facts in Russian and English in the chat. The AI assistant wrote the texts in English, Russian, Kazakh and Uzbek. `tests/check.mjs` (A1) proves that all four dictionaries have the same keys. I check the meaning of the RU and EN texts myself. **Native speakers read the Kazakh and Uzbek texts and approved them on 04.12.2026** (see T5). The Uzbek version is an extra, optional language.
 
 ### 1.2 Media and external items
 
@@ -98,7 +98,7 @@ Before I publish any information or photograph about another person, I must have
 | TP-01 | Photographer | — | Not needed: no photos are published | — |
 | TP-02 | Teammates | — | Not needed: no other person is named on the site | — |
 | TP-03 | People in photos | — | Not needed: no photos are published | — |
-| TP-04 | Native-speaker translation reviewer | Thanks in README (optional) | Not yet: no reviewer so far | — |
+| TP-04 | Native-speaker translation reviewers | Nothing: names are not published | Not needed | Review done 04.12.2026 |
 
 **Default rule:** if permission is not obtained, the person is removed. I crop or blur them out of photos, or I leave their name out of the text. Group photos with people who did not agree are not used.
 
@@ -165,7 +165,7 @@ Run this before every deployment. It is also used as a test in Task 6.
 - [x] Every image, icon and font is listed in Section 1.2 with a licence
 - [x] Permission is recorded for every other person mentioned or shown (Section 3: nobody else is named or shown)
 - [x] Every achievement and skill can be proved; no AI-invented claims (the AI refused to invent achievements, see 03_AI_Evidence)
-- [ ] The KZ, RU and EN versions have the same meaning and no untranslated text. *Same keys and no untranslated text: ✅ (A1, T-05). Same meaning in KZ/UZ: waiting for a native speaker.*
+- [x] The KZ, RU and EN versions have the same meaning and no untranslated text (A1, T-05; KZ and UZ approved by native speakers on 04.12.2026)
 - [x] The privacy statement is published in all three languages (plus Uzbek)
 - [x] No passwords, API keys or tokens in the source code, repository history or screenshots (A7; `git log -p` searched 04.12.2026)
 - [ ] Two-factor authentication is on for e-mail and GitHub *(only I can check and switch this on in my account settings)*

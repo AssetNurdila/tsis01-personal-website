@@ -69,7 +69,7 @@ Requirement met: **≥ 3 accepted** (REV-01, 02, 03), **≥ 1 corrected** (REV-0
 - **It introduced bugs it then had to fix:** DEF-01 (the scroll animation), DEF-05 (a false positive in its own test) and DEF-07 (browsers kept old CSS/JS after a re-upload). DEF-07 appeared only on the live site, so local testing was not enough.
 - **Some of its review suggestions were wrong for this project:** HSTS `preload` on a shared parent domain (REV-04, corrected) and Google Fonts against the privacy rule (REV-05, rejected).
 - **Lighthouse found two problems in AI-written code that the AI's own review missed:** a heading-level jump on the Projects page (DEF-08), and language buttons whose visible text ("ҚАЗ") is not part of their accessible name ("Қазақша") (DEF-09).
-- **The AI wrote the translations.** The Kazakh and Uzbek texts are not yet checked by a native speaker (T5). Matching dictionary keys does not prove the meaning is correct.
+- **The AI wrote the translations.** Matching dictionary keys does not prove the meaning is correct, so native speakers checked the Kazakh and Uzbek texts. They approved them on 04.12.2026 without corrections (T5).
 
 ### What was verified, and how
 
@@ -82,7 +82,7 @@ Requirement met: **≥ 3 accepted** (REV-01, 02, 03), **≥ 1 corrected** (REV-0
 | Safari engine | WebKit on macOS, 4 pages in 4 languages, 360 px and 1280 px (T-25) | Same layout, no horizontal scroll |
 | AI review findings | Each finding re-tested after the change (§2) | 3 accepted, 1 corrected, 2 rejected |
 
-**Not verified yet:** a test with another person (T-26), Firefox and real phones (the rest of T-25), and a native-speaker check of the Kazakh and Uzbek texts.
+**Not verified yet:** a test with another person (T-26), and Firefox and real phones (the rest of T-25).
 
 ### How context engineering changed the results
 

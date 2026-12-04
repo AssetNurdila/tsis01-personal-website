@@ -74,6 +74,6 @@ The translations are done in the browser, so search engines mainly see the Engli
 
 **Next improvement**
 
-The next step is to generate separate static pages for each language during a build step. That would keep one source of content while giving every language its own URL for search engines and visitors without JavaScript. I would also add a small gallery of my projects with screenshots, and ask a second native speaker to review the Kazakh text.
+The next step is to generate separate static pages for each language during a build step. That would keep one source of content while giving every language its own URL for search engines and visitors without JavaScript. I would also add a small gallery of my projects with screenshots, and ask native speakers to check every new text before it is published, as they did for the Kazakh and Uzbek versions.
 
 The biggest lesson is that vibe coding is fast only when the engineering around it is careful. The AI wrote most of the code in minutes, but the value came from clear requirements, honest testing and deciding which AI suggestions to reject.

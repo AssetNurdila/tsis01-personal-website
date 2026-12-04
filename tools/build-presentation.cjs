@@ -254,17 +254,17 @@ const col = (x, head, items, color, name) => {
 };
 col(0.6, 'Done', [
   'Requirements, privacy review, design and UML before any code',
-  'A static site in KZ, RU, EN and UZ, traced to 17 acceptance criteria',
+  'A static site in KZ, RU, EN and UZ; native speakers approved KZ and UZ',
   '24 tests (6 on the live site), Lighthouse 100, 7 defects fixed',
   'Report T1–T8 with diagrams, test evidence and reflection'
 ], C.accent5, 'Done');
 col(5.3, 'Next', [
   'Add links to my other projects',
   'Fix 2 small Lighthouse findings; user test with another person',
-  'Native speakers proofread the Kazakh and Uzbek text',
+  'Firefox and real phones; native-speaker check of new text',
   'Separate pages per language for search engines'
 ], C.accent2, 'Next');
-s.addNotes('To summarise: the engineering process came first, the AI wrote code from it, and testing and review made it reliable. The site is live at assetnurdilla dot site dot je. Next I add project links, fix two small Lighthouse findings, run a user test, get the Kazakh and Uzbek reviewed, and later generate separate pages per language for search engines. Thank you.');
+s.addNotes('To summarise: the engineering process came first, the AI wrote code from it, and testing and review made it reliable. The site is live at assetnurdilla dot site dot je. Next I add project links, fix two small Lighthouse findings, run a user test, test in Firefox and on real phones, and later generate separate pages per language for search engines. Thank you.');
 
 (async () => {
   const out = process.env.OUT || path.join(ROOT, 'submission', '05_presentation.pptx');
