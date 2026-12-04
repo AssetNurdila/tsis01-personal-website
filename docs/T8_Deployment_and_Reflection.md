@@ -9,14 +9,14 @@
 
 | Step | Action | Done |
 |------|--------|------|
-| 1 | Sign up at <https://www.infinityfree.com> (free plan only; **buy nothing**) | ☐ |
-| 2 | **Hosting Accounts → Create Account** → choose a free subdomain, `assetnurdilla.site.je` was used. Do **not** use your student ID (T2, PD-11). | ☐ |
-| 3 | **SSL Certificates** → request the free certificate for the subdomain → wait until the status is *Active*. Do this **before** uploading `.htaccess`, otherwise the HTTPS redirect will fail. | ☐ |
-| 4 | **Manage → File Manager → `htdocs/`** → delete the default file(s) | ☐ |
-| 5 | Upload **the contents** of `site/` (not the folder itself): `index.html` … `404.html`, `.htaccess`, `assets/`. Easiest: zip the contents, then use *Upload & Unzip*. Make sure hidden `.htaccess` is included. | ☐ |
-| 6 | Open `https://<subdomain>` and run tests T-15, T-20 … T-26 from T6 | ☐ |
+| 1 | Sign up at <https://www.infinityfree.com> (free plan only; **buy nothing**) | ☑ |
+| 2 | **Hosting Accounts → Create Account** → choose a free subdomain, `assetnurdilla.site.je` was used. Do **not** use your student ID (T2, PD-11). | ☑ |
+| 3 | **SSL Certificates** → request the free certificate for the subdomain → wait until the status is *Active*. Do this **before** uploading `.htaccess`, otherwise the HTTPS redirect will fail. | ☑ |
+| 4 | **Manage → File Manager → `htdocs/`** → delete the default file(s) | ☑ |
+| 5 | Upload **the contents** of `site/` (not the folder itself): `index.html` … `404.html`, `.htaccess`, `assets/`. Easiest: zip the contents, then use *Upload & Unzip*. Make sure hidden `.htaccess` is included. | ☑ |
+| 6 | Open `https://<subdomain>` and run tests T-15, T-20 … T-26 from T6 | ☑ (T-26 still open) |
 | 7 | Tag the release in Git and push: `git tag -a v1.0` → `git push --follow-tags` | ☑ |
-| 8 | Fill in §2 and `submission/04_Demo.txt` | ☐ |
+| 8 | Fill in §2 and `submission/04_Demo.txt` | ☑ |
 
 **FTP alternative:** FileZilla with the host, user and port from *FTP Details*. Type the FTP password from the dashboard straight into FileZilla, and never save it in the repository or report.
 
@@ -32,7 +32,7 @@
 | Final commit ID | `0a2dc20` (tag `v1.1`) |
 | Repository | `https://github.com/AssetNurdila/tsis01-personal-website` |
 
-**Screenshots to attach** (from the *deployed* site, not localhost):
+**Screenshots** (taken on 04.12.2026 from the *deployed* site; in `docs/screenshots/live-*.png` and Appendix B of the report). Screenshots 1–6 come from Chrome; the WebKit (Safari engine) screenshot is extra. The address bar is not part of an automated screenshot. The URL is shown in each caption, and HTTPS is proved by T-20. Screenshot 7 is not included because it would show my hosting account.
 
 1. Home, desktop, English, with the browser address bar showing the padlock and URL
 2. Education, desktop, Kazakh
@@ -66,11 +66,11 @@ The first generated version already worked in three languages, but it was not fi
 
 **What I verified**
 
-I did not trust the generated code just because it looked correct. An automated script checks that all three dictionaries have the same keys, that every link and image exists, that every image has translated alternative text, and that no phone number, ID number or secret is published. I tested language switching, persistence, the mobile menu, keyboard navigation, error handling and both colour themes in the browser. [Add: what you checked on the deployed site, the Lighthouse scores, and what your test participant struggled with.]
+I did not trust the generated code just because it looked correct. An automated script checks that all three dictionaries have the same keys, that every link and image exists, that every image has translated alternative text, and that no phone number, ID number or secret is published. I tested language switching, persistence, the mobile menu, keyboard navigation, error handling and both colour themes in the browser. On the deployed site I checked the HTTPS redirect, the security headers, the custom 404 page and every file's status. Lighthouse gave the Home page 100 for accessibility, best practices and SEO, and the page became visible in 0.7 seconds even on a throttled phone connection. The same pages also worked in the Safari engine. Deployment itself found two problems that local tests had missed: the hosting sets its own cookie, so my privacy statement had to change, and browsers kept old files after a re-upload.
 
 **Remaining limitations**
 
-The translations are done in the browser, so search engines mainly see the English version, and lists such as subjects and projects need JavaScript. The free hosting has resource limits and can be slow. [Add any test that is still failing or untested, for example an older iPhone.]
+The translations are done in the browser, so search engines mainly see the English version, and lists such as subjects and projects need JavaScript. The free hosting has resource limits and can be slow. Lighthouse found two small accessibility issues, a skipped heading level and short language-button labels, which are planned for the next version. Firefox, real phones and a test with another person are still not done.
 
 **Next improvement**
 

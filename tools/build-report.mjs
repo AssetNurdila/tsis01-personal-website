@@ -55,13 +55,22 @@ const captions = {
   'desktop-subjects-en': 'Subjects & Portfolio, desktop, English',
   'mobile-projects-ru': 'Projects, mobile 390 px, Russian',
   'mobile-activities-uz': 'Activities, mobile 390 px, Uzbek',
-  'mobile-contact-kk': 'Contact & Privacy, mobile 390 px, Kazakh'
+  'mobile-contact-kk': 'Contact & Privacy, mobile 390 px, Kazakh',
+  'live-1-home-en': 'https://assetnurdilla.site.je/ — Home, desktop, English',
+  'live-2-education-kk': 'https://assetnurdilla.site.je/education.html — Education, desktop, Kazakh',
+  'live-3-projects-ru-menu': 'https://assetnurdilla.site.je/projects.html — Projects, mobile 360 px, Russian, menu open',
+  'live-4-contact-kk': 'https://assetnurdilla.site.je/contact.html — Contact & Privacy, mobile 360 px, Kazakh (full page)',
+  'live-5-404-en': 'https://assetnurdilla.site.je/does-not-exist — custom 404 page (HTTP 404)',
+  'live-6-lighthouse-home': 'Lighthouse (mobile) on the live Home page: Accessibility 100, Best Practices 100, SEO 100',
+  'live-7-webkit-projects-uz': 'WebKit (Safari engine) on macOS — live Projects page, 360 px, Uzbek'
 };
-const gallery = shots.map(f => {
+const figure = f => {
   const key = f.replace(/\.[^.]+$/, '');
-  const cls = key.startsWith('mobile') ? 'shot mobile' : 'shot';
+  const cls = /^mobile|^live-[347]/.test(key) ? 'shot mobile' : 'shot';
   return `<figure class="${cls}"><img src="${pathToFileURL(join(ROOT, 'docs/screenshots', f))}" alt="${captions[key] || key}"><figcaption>${captions[key] || key}</figcaption></figure>`;
-}).join('\n');
+};
+const gallery = shots.filter(f => !f.startsWith('live-')).map(figure).join('\n');
+const liveGallery = shots.filter(f => f.startsWith('live-')).map(figure).join('\n');
 
 const today = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'long', year: 'numeric' });
 
@@ -99,7 +108,7 @@ const html = `<!doctype html>
   .toc ol { font-size: 11pt; line-height: 2; }
   .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
   .shot { margin: 0; break-inside: avoid; } .shot img { width: 100%; border: 1px solid #dcd6c8; border-radius: 4px; }
-  .shot.mobile img { width: 62%; display: block; margin: 0 auto; }
+  .shot.mobile img { width: auto; max-width: 62%; max-height: 120mm; display: block; margin: 0 auto; }
   figcaption { font-size: 8pt; color: #55534e; text-align: center; margin-top: 1.5mm; }
 </style></head>
 <body>
@@ -133,13 +142,18 @@ const html = `<!doctype html>
     <li>Repository, AI Workflow and Agentic Code Review</li>
     <li>Deployment, Launch Evidence and Reflection</li>
   </ol>
-  <p>Appendix A — Screenshots of the website (local test build)</p>
+  <p>Appendix A — Screenshots of the website (local test build)<br>Appendix B — Screenshots of the deployed website (04.12.2026)</p>
 </section>
 ${docs.map(section).join('\n')}
 <section class="task">
   <h1>Appendix A. Screenshots (local test build)</h1>
   <p>Taken on the local test server before deployment. Screenshots of the deployed HTTPS site are listed in Task 8 §2.</p>
   <div class="gallery">${gallery}</div>
+</section>
+<section class="task">
+  <h1>Appendix B. Deployed website (04.12.2026)</h1>
+  <p>Taken from the live HTTPS site with Chrome DevTools (screenshots 1–6) and WebKit (screenshot 7). These are the launch screenshots listed in Task 8 §2.</p>
+  <div class="gallery">${liveGallery}</div>
 </section>
 <script src="${pathToFileURL(mermaidJs)}"></script>
 <script>

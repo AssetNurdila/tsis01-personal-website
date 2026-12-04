@@ -38,11 +38,11 @@ Result legend: ✅ PASS · ❌ FAIL · ⚠️ WARN · ⬜ PENDING (must be run b
 | T-21 | 404 (deployed) | Open `https://<subdomain>/nope` | Custom 404 page in the current language with link to Home | `/does-not-exist-xyz` → HTTP 404 with the custom page in Russian, link to `/index.html` | ✅ |
 | T-22 | Assets (deployed) | DevTools → Network on every page | No 404 responses for CSS/JS/SVG | All 17 files (8 pages, CSS, 2 scripts, 4 dictionaries, 2 SVG) return 200 with UTF-8; network log of real page loads shows only 200 | ✅ |
 | T-23 | Contact links (deployed) | Click e-mail and GitHub | Mail client opens with the correct address; profiles open in a new tab | `mailto:a_nurdilla@kbtu.kz` built correctly; GitHub link `https://github.com/AssetNurdila` opens in a new tab with `noopener noreferrer`. Opening the mail client itself: check manually | ✅ |
-| T-24 | Lighthouse | Chrome DevTools → Lighthouse (mobile) on Home and Projects | Accessibility ≥ 90, Performance ≥ 85 | | ⬜ |
-| T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | Chromium local ✅; others | ⬜ |
+| T-24 | Lighthouse | Chrome DevTools → Lighthouse (mobile) on Home and Projects | Accessibility ≥ 90, Performance ≥ 85 | 04.12.2026, live site, mobile. **Home:** Accessibility 100, Best Practices 100, SEO 100. **Projects:** Accessibility 98 (heading order → DEF-08), Best Practices 100, SEO 100. Performance measured with a Chrome performance trace (Slow 4G, 4× CPU slowdown): LCP 0.70 s, CLS 0.00 ("good" limits: 2.5 s and 0.1). Lighthouse also warned that InfinityFree's anti-bot redirect (`?i=1` → `?i=2`) happens before the page loads. | ✅ |
+| T-25 | Cross-browser | Chrome, Firefox, Safari/iOS, Android Chrome | Same layout and behaviour | 04.12.2026, live site. **Chromium** (Chrome + the app's browser): ✅. **WebKit, the Safari engine** (macOS WKWebView): Home KZ, Education RU, Projects UZ, Contact EN at 360 px and 1280 px. Results: correct `lang` and title, 1 `<h1>`, 7 nav links, translated menu label, no horizontal scroll ✅. **Firefox, a real iPhone and a real Android phone: not tested.** | ⚠️ partial |
 | T-26 | User test | Another person completes the tasks in §4 | All tasks done in ≤ 2 clicks without help | | ⬜ |
 
-**Executed so far:** 22 tests (T-01 … T-18 locally, T-20 … T-23 on the deployed site) with real results. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, error handling and security. Deployed-site, Lighthouse, cross-browser and user tests (T-20 … T-26) must be run after deployment.
+**Executed so far:** 24 tests with real results: T-01 … T-18 locally, and T-20 … T-25 on the deployed site. That is above the 12 required, and it covers navigation, language switching, responsive layout, links, accessibility, performance, error handling, security and two browser engines. **Still open:** T-26 (a test with another person) and the Firefox and real-phone parts of T-25. A real person has to do these, so they are not marked as passed.
 
 ---
 
@@ -94,20 +94,22 @@ Non-functional requirements:
 | NFR | Test(s) | Result |
 |-----|---------|--------|
 | NFR-01 Responsiveness | T-06, T-07 | ✅ |
-| NFR-02 Usability (≤ 2 clicks) | T-01, T-26 | ✅ structure · ⬜ user test |
-| NFR-03 Accessibility | T-08, T-09, T-24 | ✅ manual · ⬜ Lighthouse |
+| NFR-02 Usability (≤ 2 clicks) | T-01, T-26 | ✅ structure · ⬜ user test (T-26) |
+| NFR-03 Accessibility | T-08, T-09, T-24 | ✅ manual · ✅ Lighthouse 100 / 98 |
 | NFR-04 Privacy | T-11 | ✅ |
 | NFR-05 Security | T-10, T-12, T-20, §5 | ✅ |
-| NFR-06 Performance | T-24 (all files in `site/` together ≈ 91 KB uncompressed, far below the 1.5 MB budget) | ⬜ Lighthouse |
+| NFR-06 Performance | T-24 (all files in `site/` together ≈ 91 KB uncompressed, far below the 1.5 MB budget) | ✅ LCP 0.70 s, CLS 0 |
 | NFR-07 Maintainability | A1, code review §5 of T7 | ✅ |
-| NFR-08 Compatibility | T-25 | ⬜ |
+| NFR-08 Compatibility | T-25 | ✅ Chromium, WebKit · ⬜ Firefox, real phones |
 | NFR-09 Localisation | T-05, T-15 | ✅ local · ✅ deployed (Education page in KZ, 28.11.2026) |
 
 ---
 
 ## 4. Manual User Testing (with another person)
 
-**Participant:** [first name only, with permission] · **Date:** [dd.mm.2026] · **Device:** [phone model / laptop]
+**Status: not run yet (04.12.2026).** This test needs a real person. Its results are never filled in without one.
+
+**Participant:** first name only, with permission · **Date:** — · **Device:** —
 
 Give these tasks without help and write down what happens:
 
@@ -133,7 +135,7 @@ Give these tasks without help and write down what happens:
 | Authentication | Not used (EX-01), so there is no login to attack | — |
 | Graceful failure | Missing key → English or key fallback (T-13); storage blocked → still works (T-14); JS off → English text and a `<noscript>` note; i18n failure → page shown after 1.5 s; custom 404 | T-13, T-14 |
 | Clickjacking / sniffing | `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff`, `frame-ancestors 'self'` | `.htaccess` |
-| Backup of source files | Git repository on GitHub + local copy. The site can be redeployed from `site/` at any time. | ⬜ add GitHub URL |
+| Backup of source files | Git repository on GitHub + local copy. The site can be redeployed from `site/` at any time. | ✅ https://github.com/AssetNurdila/tsis01-personal-website (tags `v1.0`, `v1.1`) |
 
 ---
 
@@ -148,3 +150,5 @@ Give these tasks without help and write down what happens:
 | DEF-05 | `tests/check.mjs` first run | A9 counted JSON arrays (`[{…}]`) as placeholders (a false positive in the test itself) | Low: test bug | Scan only string values | Count dropped to real placeholders ✅ |
 | DEF-06 | Live-site test (T-20) | InfinityFree sets a technical anti-bot cookie `__test`, but the privacy statement said the site uses no cookies | Medium: inaccurate privacy claim | Privacy statement in KZ/RU/EN/UZ now says the site has no own cookies and names the hosting security cookie | Re-uploaded; text checked on the live Contact page ✅ |
 | DEF-07 | Re-upload on the live site | Scripts and styles were cached for 7 days without a version in their URLs, so a returning visitor kept seeing the old privacy text | Low: stale content | All asset links now end in `?v=1.1`; the version is raised on every release | Live pages load `?v=1.1` files; new project link visible immediately ✅ |
+| DEF-08 | Lighthouse T-24 (Projects) | List titles (timeline, cards, projects) are `<h3>` directly under the page `<h1>`, so one heading level is skipped | Low: accessibility (score 98) | Planned for v1.2: render these titles as `<h2>` and keep their current size with CSS | ⬜ open: the fix changes the deployed files and needs a re-upload |
+| DEF-09 | Lighthouse T-24 (label-in-name) | Language buttons show "ҚАЗ / РУС / ENG / UZB", but their accessible names are "Қазақша / Русский / English / O‘zbekcha". Voice-control users who say the visible text may not match the button (WCAG 2.5.3) | Low: accessibility | Planned for v1.2: start each name with the visible text, e.g. `aria-label="ҚАЗ — Қазақша"` | ⬜ open: needs a re-upload |

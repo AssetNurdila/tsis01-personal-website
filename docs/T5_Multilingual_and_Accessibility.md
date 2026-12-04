@@ -80,11 +80,11 @@ Every language uses the **same keys, the same page structure and the same number
 
 1. The English text was written first. The Russian and Kazakh versions were drafted with the AI assistant.
 2. **I reviewed every Russian and Kazakh string myself** and checked that each one means the same as the English. *(Confirm this once you have actually done it.)*
-3. ⬜ A native Kazakh speaker, [name, with permission], proofreads `kk.js`. Record the date and any corrections here:
+3. ⬜ A native Kazakh speaker (first name only, with permission) proofreads `kk.js`, and an Uzbek speaker proofreads `uz.js`. **Not done yet (04.12.2026).** Record the date and any corrections here:
 
 | Date | Reviewer | Changes made |
 |------|----------|--------------|
-| [dd.mm.2026] | [name] | [e.g. "белсенділік" → "қоғамдық жұмыс" in nav] |
+| — | — | No review yet |
 
 4. After your real content replaces the placeholders, repeat steps 2–3. New text is the most likely place for translation errors.
 

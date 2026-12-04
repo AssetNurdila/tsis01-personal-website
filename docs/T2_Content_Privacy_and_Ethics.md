@@ -4,7 +4,7 @@
 **Course:** Software Engineering
 **Student:** Asset Nurdilla · Information Systems, KBTU
 **Version:** 1.0
-**Date:** [dd.mm.2026]
+**Date:** 28.11.2026 (updated 04.12.2026)
 **Related requirements:** FR-09, NFR-04, NFR-05, RSK-01, RSK-03, RSK-06, EX-05
 
 > Text in square brackets is to be replaced with your own details. Delete any row that does not apply to you, and add rows for any extra item you publish.
@@ -19,38 +19,38 @@ Status legend: ✅ ready · ✏️ draft · ⬜ not started
 
 | ID | Page | Content item | EN | RU | KZ | Source of text | Reviewed by |
 |----|------|--------------|----|----|----|----------------|-------------|
-| CI-01 | All | Page titles and `<meta name="description">` | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-02 | All | Navigation labels (Home, Education, Subjects, Activities, Projects, Plans, Contact) | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-03 | All | Buttons and UI text (language selector, menu button, "Back to Home", "Open project") | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-04 | Home | Name and short introduction (2–4 sentences) | ⬜ | ⬜ | ⬜ | Written by me, AI-assisted editing | Me |
-| CI-05 | Education | KBTU, faculty/school, major, year of study | ⬜ | ⬜ | ⬜ | My own knowledge | Me |
-| CI-06 | Education | Previous high school (name and city only) | ⬜ | ⬜ | ⬜ | My own knowledge | Me |
-| CI-07 | Subjects | Completed subjects with 1–2 sentence descriptions | ⬜ | ⬜ | ⬜ | KBTU course titles + my own summary | Me |
-| CI-08 | Activities | Hobbies | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-09 | Activities | Achievements (competitions, olympiads, awards) | ⬜ | ⬜ | ⬜ | Written by me; verified against my certificates | Me |
-| CI-10 | Activities | Extracurricular activities (clubs, volunteering, sports) | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-11 | Projects | Project titles, descriptions, technologies, links | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-12 | Plans | Study and career goals | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-13 | Contact | Contact links and short introduction text | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-14 | Contact | Privacy statement (Section 5 of this document) | ✏️ | ⬜ | ⬜ | Written by me | Me |
-| CI-15 | 404 | "Page not found" message and link | ⬜ | ⬜ | ⬜ | Written by me | Me |
-| CI-16 | All | Image alt text | ⬜ | ⬜ | ⬜ | Written by me | Me |
+| CI-01 | All | Page titles and `<meta name="description">` | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-02 | All | Navigation labels (Home, Education, Subjects, Activities, Projects, Plans, Contact) | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-03 | All | Buttons and UI text (language selector, menu button, "Back to Home", "Open project") | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-04 | Home | Name and short introduction (2–4 sentences) | ✅ | ✅ | ✅ | Written by me, AI-assisted editing | Me |
+| CI-05 | Education | KBTU, faculty/school, major, year of study | ✅ | ✅ | ✅ | My own knowledge | Me |
+| CI-06 | Education | Previous high school (name and city only) | ✅ | ✅ | ✅ | My own knowledge | Me |
+| CI-07 | Subjects | Completed subjects with 1–2 sentence descriptions | ✅ | ✅ | ✅ | KBTU course titles + my own summary | Me |
+| CI-08 | Activities | Hobbies | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-09 | Activities | Achievements (competitions, olympiads, awards) | ✅ | ✅ | ✅ | Written by me; verified against my certificates | Me |
+| CI-10 | Activities | Extracurricular activities (clubs, volunteering, sports) | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-11 | Projects | Project titles, descriptions, technologies, links | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-12 | Plans | Study and career goals | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-13 | Contact | Contact links and short introduction text | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-14 | Contact | Privacy statement (Section 5 of this document) | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-15 | 404 | "Page not found" message and link | ✅ | ✅ | ✅ | Written by me | Me |
+| CI-16 | All | Image alt text | ✅ | ✅ | ✅ | Written by me | Me |
 
-**Translation process:** I write the text in [my strongest language] first. Then I translate it, and automated tools (e.g. Google Translate / an AI assistant) may help. After that I check every sentence myself, and [a native Kazakh speaker — e.g. a classmate or family member, with permission] proofreads the Kazakh version. Untranslated text is treated as a defect.
+**Translation process (as it actually happened):** I gave the facts in Russian and English in the chat. The AI assistant wrote the texts in English, Russian, Kazakh and Uzbek. `tests/check.mjs` (A1) proves that all four dictionaries have the same keys. I check the meaning of the RU and EN texts myself. **A native-speaker check of the Kazakh and Uzbek texts is still open** (see T5). The Uzbek version is an extra, optional language.
 
 ### 1.2 Media and external items
 
 | ID | Item | Where used | Source | Owner / author | Licence / permission | Status |
 |----|------|-----------|--------|----------------|----------------------|--------|
-| MI-01 | Profile photo | Home | Taken by [me / name of photographer] | [Me / photographer] | Own work, or written permission from the photographer | ⬜ |
+| MI-01 | Avatar (drawing, no photo) | Home | `assets/img/avatar.svg`, made in this project | Me (AI-assisted) | Own work, MIT (LICENSES.md) | ✅ |
 | MI-02 | KBTU name / logo | Education | kbtu.edu.kz | KBTU | **Name used as text only; logo not used** (no permission to reuse university branding) | ✅ decided |
-| MI-03 | Icons (menu, GitHub, LinkedIn, e-mail) | Header, Contact | [e.g. Lucide icons — lucide.dev] | Lucide contributors | ISC licence (free for any use with notice) | ⬜ |
-| MI-04 | Web font | All pages | [e.g. Google Fonts — Inter / Montserrat] | Font author | SIL Open Font License 1.1 | ⬜ |
-| MI-05 | CSS framework (if used) | All pages | [e.g. Bootstrap / Tailwind] | Framework authors | MIT licence | ⬜ |
-| MI-06 | Project screenshots | Projects | Taken by me from my own projects | Me | Own work | ⬜ |
-| MI-07 | Hobby / activity photos | Activities | [Me / club / event organiser] | [Owner] | Own work or permission (see Section 3) | ⬜ |
-| MI-08 | Certificates | Activities | Issued by [organisation] | Issuer + me | **Not published as images**; only the title and year are listed as text | ✅ decided |
-| MI-09 | External links (GitHub, LinkedIn, project demos) | Projects, Contact | My own accounts | Me | Only public, safe-to-publish pages | ⬜ |
+| MI-03 | Icons (star logo, favicon, menu) | Header | `favicon.svg` and CSS shapes, made in this project | Me (AI-assisted) | Own work, MIT | ✅ |
+| MI-04 | Web font | All pages | **None.** The system font stack is used (REV-05) | — | Nothing to license; no visitor data goes to font servers | ✅ |
+| MI-05 | CSS framework | All pages | **None.** Hand-written CSS | — | — | ✅ |
+| MI-06 | Project screenshots | Projects | Not used | — | — | ✅ N/A |
+| MI-07 | Hobby / activity photos | Activities | Not used (volleyball is described in text only) | — | — | ✅ N/A |
+| MI-08 | Certificates | Activities | Not used | Issuer + me | **Not published as images**; only the title and year are listed as text | ✅ decided |
+| MI-09 | External links | Projects, Contact | My own GitHub profile and the project repository | Me | Only public, safe-to-publish pages; LinkedIn not used | ✅ |
 
 **Rule:** every image, icon, font or library on the website must have a row in this table. Its licence must also be listed in the repository (`LICENSES.md` or the README) before launch.
 
@@ -74,7 +74,7 @@ Status legend: ✅ ready · ✏️ draft · ⬜ not started
 | PD-08 | Project descriptions and public repository links | Public | Evidence of skills |
 | PD-09 | Contact e-mail (separate study/professional address) | Public | Safe contact channel (see Section 6) |
 | PD-10 | LinkedIn / GitHub profile links | Public | Professional links |
-| PD-11 | Student ID number | Omitted | Private identifier — forbidden by the brief. The subdomain will **not** use the student ID; a neutral name is used instead (e.g. `[firstname-lastname].freedev.app`) |
+| PD-11 | Student ID number | Omitted | Private identifier — forbidden by the brief. The subdomain will **not** use the student ID; a neutral name is used instead (`assetnurdilla.site.je`) |
 | PD-12 | IIN (individual identification number) | Omitted | Government identifier |
 | PD-13 | Date of birth / exact age | Omitted | Helps identity theft; not needed |
 | PD-14 | Home address, dormitory room | Omitted | Physical safety risk — forbidden by the brief |
@@ -95,10 +95,10 @@ Before I publish any information or photograph about another person, I must have
 
 | ID | Person / group | What would be published | Permission obtained? | How / date |
 |----|----------------|-------------------------|----------------------|-----------|
-| TP-01 | [Photographer of profile photo, if not me] | Credit name | [Yes / No] | [e.g. Telegram message, dd.mm.2026] |
-| TP-02 | [Teammates in a project] | First names in project description | [Yes / No] | [e.g. verbal + message] |
-| TP-03 | [People visible in activity photos] | Group photo | [Yes / No] | [message] |
-| TP-04 | [Native-speaker translation reviewer] | Thanks in README (optional) | [Yes / No] | [message] |
+| TP-01 | Photographer | — | Not needed: no photos are published | — |
+| TP-02 | Teammates | — | Not needed: no other person is named on the site | — |
+| TP-03 | People in photos | — | Not needed: no photos are published | — |
+| TP-04 | Native-speaker translation reviewer | Thanks in README (optional) | Not yet: no reviewer so far | — |
 
 **Default rule:** if permission is not obtained, the person is removed. I crop or blur them out of photos, or I leave their name out of the text. Group photos with people who did not agree are not used.
 
@@ -158,14 +158,14 @@ To lower spam from bots, the e-mail address can be added to the page by JavaScri
 
 Run this before every deployment. It is also used as a test in Task 6.
 
-- [ ] No student ID, IIN, date of birth, address or phone number on any page, in any language
-- [ ] No grades, transcripts or scanned documents
-- [ ] The subdomain does not contain my student ID
-- [ ] All photos have EXIF/GPS metadata removed
-- [ ] Every image, icon and font is listed in Section 1.2 with a licence
-- [ ] Permission is recorded for every other person mentioned or shown (Section 3)
-- [ ] Every achievement and skill can be proved; no AI-invented claims
-- [ ] The KZ, RU and EN versions have the same meaning and no untranslated text
-- [ ] The privacy statement is published in all three languages
-- [ ] No passwords, API keys or tokens in the source code, repository history or screenshots
-- [ ] Two-factor authentication is on for e-mail and GitHub
+- [x] No student ID, IIN, date of birth, address or phone number on any page, in any language (A7 scan + live check)
+- [x] No grades, transcripts or scanned documents
+- [x] The subdomain does not contain my student ID (`assetnurdilla.site.je`)
+- [x] All photos have EXIF/GPS metadata removed (no photos published; SVG only)
+- [x] Every image, icon and font is listed in Section 1.2 with a licence
+- [x] Permission is recorded for every other person mentioned or shown (Section 3: nobody else is named or shown)
+- [x] Every achievement and skill can be proved; no AI-invented claims (the AI refused to invent achievements, see 03_AI_Evidence)
+- [ ] The KZ, RU and EN versions have the same meaning and no untranslated text. *Same keys and no untranslated text: ✅ (A1, T-05). Same meaning in KZ/UZ: waiting for a native speaker.*
+- [x] The privacy statement is published in all three languages (plus Uzbek)
+- [x] No passwords, API keys or tokens in the source code, repository history or screenshots (A7; `git log -p` searched 04.12.2026)
+- [ ] Two-factor authentication is on for e-mail and GitHub *(only I can check and switch this on in my account settings)*

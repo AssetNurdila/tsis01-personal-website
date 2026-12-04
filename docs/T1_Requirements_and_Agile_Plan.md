@@ -4,7 +4,7 @@
 **Course:** Software Engineering
 **Student:** Asset Nurdilla · Information Systems, KBTU
 **Version:** 1.0 (baseline before code generation)
-**Date:** [dd.mm.2026]
+**Date:** 28.11.2026
 
 > Text in square brackets is to be replaced with your own details before submission.
 
@@ -75,7 +75,7 @@ The website is built through a documented vibe-coding workflow: I write the requ
 
 | ID | Constraint |
 |----|-----------|
-| CON-01 | Hosting must be InfinityFree with a free subdomain (e.g. `studentid.freedev.app`); no purchases |
+| CON-01 | Hosting must be InfinityFree with a free subdomain (used: `assetnurdilla.site.je`); no purchases |
 | CON-02 | Only free tokens of a vibe-coding platform / AI assistant may be used |
 | CON-03 | The website must support Kazakh, Russian and English completely |
 | CON-04 | Only truthful information; no fabricated achievements or skills |
@@ -240,15 +240,15 @@ The website is built through a documented vibe-coding workflow: I write the requ
 
 ## 12. Teacher Supervision Checkpoint Log
 
-Fill in this table after each meeting with the teacher.
+Fill in this table after each meeting with the teacher. **No meeting had been recorded when this report was built (04.12.2026).** The rows are filled in only after a real meeting, never in advance.
 
 | Checkpoint | Date | Teacher feedback | What I changed | Affected IDs |
 |------------|------|------------------|----------------|--------------|
-| #01 Requirements approval | [date] | [feedback] | [change] | [e.g. FR-03, US-02] |
-| #02 Design approval | [date] | [feedback] | [change] | |
-| #03 Prototype review | [date] | [feedback] | [change] | |
-| #04 Quality review | [date] | [feedback] | [change] | |
-| #05 Launch review | [date] | [feedback] | [change] | |
+| #01 Requirements approval | — | — | — | — |
+| #02 Design approval | — | — | — | — |
+| #03 Prototype review | — | — | — | — |
+| #04 Quality review | — | — | — | — |
+| #05 Launch review | — | — | — | — |
 
 ---
 
@@ -256,5 +256,7 @@ Fill in this table after each meeting with the teacher.
 
 | Version | Date | Change | Reason |
 |---------|------|--------|--------|
-| 1.0 | [date] | Initial baseline: 12 FR, 9 NFR, 9 user stories, 17 AC | Created before code generation |
-| | | | |
+| 1.0 | 28.11.2026 | Initial baseline: 12 FR, 9 NFR, 9 user stories, 17 AC | Created before code generation |
+| 1.1 | 28.11.2026 | Uzbek (Latin) added as a fourth, optional language. Kazakh, Russian and English stay mandatory. | Recommended by the brief; my request |
+| 1.2 | 29.11.2026 | The project card links to the public GitHub repository. Asset URLs are versioned (`?v=`). | Evidence for FR (projects); DEF-07 |
+| 1.3 | 04.12.2026 | Lighthouse findings DEF-08 and DEF-09 added to the backlog for v1.2 | T-24 |

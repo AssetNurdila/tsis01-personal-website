@@ -1,0 +1,10 @@
+TSIS #01 — Vibe-Coded Personal Website
+Student: Asset Nurdilla · Information Systems, KBTU
+
+Public repository:  https://github.com/AssetNurdila/tsis01-personal-website
+Release tag (deployed site): v1.1  (commit 0a2dc20)
+Live website:       https://assetnurdilla.site.je
+
+The repository contains the source code (site/), README.md, AGENTS.md,
+automated checks (tests/check.mjs), the report sources (docs/T1–T8)
+and the build tools for the submission files (tools/).

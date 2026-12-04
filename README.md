@@ -3,7 +3,7 @@
 A personal portfolio website in **Kazakh, Russian and English** (required) plus **Uzbek** (additional), built with a documented vibe-coding workflow and hosted on InfinityFree over HTTPS.
 
 - **Live site:** `https://assetnurdilla.site.je`
-- **Repository:** <https://github.com/AssetNurdila/tsis01-personal-website> (release tag `v1.0`)
+- **Repository:** <https://github.com/AssetNurdila/tsis01-personal-website> (release tags `v1.0`, `v1.1`)
 - **Author:** Asset Nurdilla · Information Systems, KBTU
 - **Stack:** HTML5, CSS3, vanilla JavaScript — no frameworks, no build step, no database
 
@@ -57,7 +57,8 @@ node tests/check.mjs --release
 | `submission/01_Report.pdf` | Run `cd tools && npm install` once, then `node tools/build-report.mjs` (needs Google Chrome). Rebuild after you fill in the deployment results in T6/T8. |
 | `submission/05_presentation.pptx` | `node tools/build-presentation.cjs`. The committed file already has the theme colours applied; a rebuild without the theme step falls back to Office's default palette. |
 | `submission/04_Demo.txt` | Edit by hand after deployment. |
-| `03_AI_Evidence.pdf` | Export the full AI conversation (exact prompts and responses) from the AI tool, then add your evaluation from T7 §3. |
+| `submission/02_Repository_Link.txt` | The public repository URL and release tag. |
+| `submission/03_AI_Evidence.pdf` | `node tools/build-evidence.mjs <session transcript .jsonl>`. It copies every prompt and AI reply exactly, lists the AI's actions, and adds the evaluation from T7 §3. |
 
 ## How to edit content
 
